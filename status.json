@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T00:32:54.398Z",
+  "updatedAt": "2026-12-02T21:58:00.013Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-02T00:32:54.132Z",
-    "lastSuccessAt": "2026-12-02T00:32:54.132Z",
-    "lastRunStatus": "checked-4-posts"
+    "lastCheckedAt": "2026-12-02T21:57:59.888Z",
+    "lastSuccessAt": "2026-12-02T21:57:59.888Z",
+    "lastRunStatus": "checked-9-posts"
   },
   "latestObservedPost": {
-    "id": "2127649979397525698",
-    "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
-    "url": "https://x.com/thsottiaux/status/2127649979397525698",
-    "postCreatedAt": "2026-12-01T06:24:19.000Z"
+    "id": "2128238343527989714",
+    "text": "@AdamHoltererer At least we break things less",
+    "url": "https://x.com/thsottiaux/status/2128238343527989714",
+    "postCreatedAt": "2026-12-02T21:22:16.000Z"
   },
   "latest": {
     "reset": {
@@ -71,6 +71,58 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "0a1552a748991498534f6749abf189d7abcf26c34faf86d40cf64b31443bca95",
+      "id": "2128180097371021400",
+      "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).",
+      "url": "https://x.com/thsottiaux/status/2128180097371021400",
+      "postCreatedAt": "2026-12-02T17:30:49.000Z",
+      "detectedAt": "2026-12-02T21:57:59.887Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "805bd3a30b50edf9294842aa36d51d6ac09556b89e8e0e72a4a74046d70d79f0",
+      "id": "2127987172976529572",
+      "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572",
+      "postCreatedAt": "2026-12-02T04:44:12.000Z",
+      "detectedAt": "2026-12-02T21:57:59.887Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Tomorrow, we reset again",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Tomorrow, we reset again",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "56365264db063de76c316b2656856cb2a92341f9f60c0125b384f15a1bddc63e",
       "id": "2127649979397525698",
@@ -530,58 +582,6 @@
             "start": null,
             "end": null,
             "evidence": "@notjazii Team never stops. We'll get it right on all levels one day, in the meantime it's a pretty good jump on all fronts and cheaper/faster.",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "750909f9b816c5cd538bf49562f7c0f2afe60cf1ba04fa5e47bb7240cc53d55b",
-      "id": "2122754551187132438",
-      "text": "These models are extremely efficient, which you feel in speed to complete tasks, cost and how much further your usage goes https://t.co/HIFob2j9Ag",
-      "url": "https://x.com/thsottiaux/status/2122754551187132438",
-      "postCreatedAt": "2026-11-17T18:11:38.000Z",
-      "detectedAt": "2026-11-17T19:23:07.546Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "These models are extremely efficient, which you feel in speed to complete tasks, cost and how much further your usage goes https://t.co/HIFob2j9Ag",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "These models are extremely efficient, which you feel in speed to complete tasks, cost and how much further your usage goes https://t.co/HIFob2j9Ag",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "ec245e36cc102b2232cc4a4ac0027bad560c07ac48d455c1d0ef3e194a1fa84e",
-      "id": "2121036562058400200",
-      "text": "We announced new tools we're developing for cybersecurity today across automated patching and automated red teaming. Watch the recording here https://t.co/fW371aFjB5",
-      "url": "https://x.com/thsottiaux/status/2121036562058400200",
-      "postCreatedAt": "2026-11-13T00:24:58.000Z",
-      "detectedAt": "2026-11-13T01:19:53.129Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "We announced new tools we're developing for cybersecurity today across automated patching and automated red teaming. Watch the recording here https://t.co/fW371aFjB5",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "We announced new tools we're developing for cybersecurity today across automated patching and automated red teaming. Watch the recording here https://t.co/fW371aFjB5",
             "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
           }
         }

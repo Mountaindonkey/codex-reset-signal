@@ -3,16 +3,73 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2127649979397525698",
-  "lastCheckedAt": "2026-12-02T00:32:54.132Z",
-  "lastSuccessAt": "2026-12-02T00:32:54.132Z",
-  "lastRunStatus": "checked-4-posts",
-  "postsScanned": 283,
+  "sinceId": "2128238343527989714",
+  "lastCheckedAt": "2026-12-02T21:57:59.888Z",
+  "lastSuccessAt": "2026-12-02T21:57:59.888Z",
+  "lastRunStatus": "checked-9-posts",
+  "postsScanned": 292,
   "matches": [
+    {
+      "version": "0a1552a748991498534f6749abf189d7abcf26c34faf86d40cf64b31443bca95",
+      "id": "2128180097371021400",
+      "canonicalId": "2128180097371021400",
+      "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).",
+      "createdAt": "2026-12-02T17:30:49.000Z",
+      "url": "https://x.com/thsottiaux/status/2128180097371021400",
+      "media": [],
+      "detectedAt": "2026-12-02T21:57:59.887Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions",
+        "email"
+      ],
+      "notifiedAt": "2026-12-02T21:57:59.964Z"
+    },
+    {
+      "version": "805bd3a30b50edf9294842aa36d51d6ac09556b89e8e0e72a4a74046d70d79f0",
+      "id": "2127987172976529572",
+      "canonicalId": "2127987172976529572",
+      "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+      "createdAt": "2026-12-02T04:44:12.000Z",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572",
+      "media": [],
+      "detectedAt": "2026-12-02T21:57:59.887Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Tomorrow, we reset again",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Tomorrow, we reset again",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions",
+        "email"
+      ],
+      "notifiedAt": "2026-12-02T21:57:59.891Z"
+    },
     {
       "version": "56365264db063de76c316b2656856cb2a92341f9f60c0125b384f15a1bddc63e",
       "id": "2127649979397525698",
-      "canonicalId": "2127649979397525698",
       "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
       "createdAt": "2026-12-01T06:24:19.000Z",
       "url": "https://x.com/thsottiaux/status/2127649979397525698",
@@ -32,16 +89,15 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-02T00:32:54.296Z",
       "channels": [
         "github-actions",
         "email"
-      ],
-      "notifiedAt": "2026-12-02T00:32:54.296Z"
+      ]
     },
     {
       "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
       "id": "2127647342405054646",
-      "canonicalId": "2127647342405054646",
       "text": "Global reset tomorrow around 4pm PST. We're so back",
       "createdAt": "2026-12-01T06:13:50.000Z",
       "url": "https://x.com/thsottiaux/status/2127647342405054646",
@@ -61,11 +117,11 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-02T00:32:54.136Z",
       "channels": [
         "github-actions",
         "email"
-      ],
-      "notifiedAt": "2026-12-02T00:32:54.136Z"
+      ]
     },
     {
       "version": "3786ae5c794d75988cc73604a92f98c57d6e3e3c1675bd101664466e7c1249ff",
@@ -522,70 +578,6 @@
         "github-actions",
         "email"
       ]
-    },
-    {
-      "version": "750909f9b816c5cd538bf49562f7c0f2afe60cf1ba04fa5e47bb7240cc53d55b",
-      "id": "2122754551187132438",
-      "text": "These models are extremely efficient, which you feel in speed to complete tasks, cost and how much further your usage goes https://t.co/HIFob2j9Ag",
-      "createdAt": "2026-11-17T18:11:38.000Z",
-      "url": "https://x.com/thsottiaux/status/2122754551187132438",
-      "media": [
-        {
-          "mediaKey": "2122754370001600512",
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HXWJ2klagAAb-MU.png?name=orig",
-          "previewImageUrl": null,
-          "altText": null
-        }
-      ],
-      "detectedAt": "2026-11-17T19:23:07.546Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "These models are extremely efficient, which you feel in speed to complete tasks, cost and how much further your usage goes https://t.co/HIFob2j9Ag",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "These models are extremely efficient, which you feel in speed to complete tasks, cost and how much further your usage goes https://t.co/HIFob2j9Ag",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "notifiedAt": "2026-11-17T19:23:07.549Z",
-      "channels": [
-        "github-actions",
-        "email"
-      ]
-    },
-    {
-      "version": "ec245e36cc102b2232cc4a4ac0027bad560c07ac48d455c1d0ef3e194a1fa84e",
-      "id": "2121036562058400200",
-      "text": "We announced new tools we're developing for cybersecurity today across automated patching and automated red teaming. Watch the recording here https://t.co/fW371aFjB5",
-      "createdAt": "2026-11-13T00:24:58.000Z",
-      "url": "https://x.com/thsottiaux/status/2121036562058400200",
-      "media": [],
-      "detectedAt": "2026-11-13T01:19:53.129Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "We announced new tools we're developing for cybersecurity today across automated patching and automated red teaming. Watch the recording here https://t.co/fW371aFjB5",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "We announced new tools we're developing for cybersecurity today across automated patching and automated red teaming. Watch the recording here https://t.co/fW371aFjB5",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "notifiedAt": "2026-11-13T01:19:53.356Z",
-      "channels": [
-        "github-actions",
-        "email"
-      ]
     }
   ],
   "outbox": [],
@@ -872,14 +864,23 @@
     "2127647342405054646": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
     "2127649228642279840": "c3518bee8020c5155fca23e6ec12099465ae9462625b27436774a0f6461c4476",
     "2127649353124954552": "64fc24d2858875e22ce1542bc2238cccb48dc121271960ff321276724c9a1af0",
-    "2127649979397525698": "56365264db063de76c316b2656856cb2a92341f9f60c0125b384f15a1bddc63e"
+    "2127649979397525698": "56365264db063de76c316b2656856cb2a92341f9f60c0125b384f15a1bddc63e",
+    "2127979299307430090": "35cc6b831e2c5b386ec06c4d6c3ef5772f0f2c3d6cb5bc1da2ffb9e4c86caf29",
+    "2127981425240797284": "d31d21a3a1678fcab3eeb74f66015889801e14e175417b0cc438801af511961a",
+    "2127987172976529572": "805bd3a30b50edf9294842aa36d51d6ac09556b89e8e0e72a4a74046d70d79f0",
+    "2127989535388917983": "b074d51caf823d8fd13074f019bf31f84d26d390471349eca89982d2e808fe9a",
+    "2128040464645542323": "65785fcf8371f5eacbe4f13116214d63a745659ebe3f0aee6c7e64378673237d",
+    "2128179727626359204": "1433fc1195f75b71729fc9d9d610805a5c648b20a24f580541401f9b6d28232f",
+    "2128180097371021400": "0a1552a748991498534f6749abf189d7abcf26c34faf86d40cf64b31443bca95",
+    "2128186557094097294": "1340c0452aaa93a414aeb7b3090e445b4a86dfb0d68f79afe647a5f79cfe511a",
+    "2128238343527989714": "72ab61dcdd9c88e8b66b2d6571375d81d62c4a59019b280950630e9aa7715ec3"
   },
   "latestObservedPost": {
-    "id": "2127649979397525698",
-    "canonicalId": "2127649979397525698",
-    "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
-    "createdAt": "2026-12-01T06:24:19.000Z",
-    "url": "https://x.com/thsottiaux/status/2127649979397525698",
+    "id": "2128238343527989714",
+    "canonicalId": "2128238343527989714",
+    "text": "@AdamHoltererer At least we break things less",
+    "createdAt": "2026-12-02T21:22:16.000Z",
+    "url": "https://x.com/thsottiaux/status/2128238343527989714",
     "media": []
   },
   "eventParserVersion": 5
