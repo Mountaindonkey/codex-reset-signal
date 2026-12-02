@@ -1,22 +1,47 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T05:53:14.482Z",
+  "updatedAt": "2026-12-02T00:32:54.398Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-01T05:53:14.317Z",
-    "lastSuccessAt": "2026-12-01T05:53:14.317Z",
-    "lastRunStatus": "checked-5-posts"
+    "lastCheckedAt": "2026-12-02T00:32:54.132Z",
+    "lastSuccessAt": "2026-12-02T00:32:54.132Z",
+    "lastRunStatus": "checked-4-posts"
   },
   "latestObservedPost": {
-    "id": "2127632122823549130",
-    "text": "Should we rebrand Codex to Cursor",
-    "url": "https://x.com/thsottiaux/status/2127632122823549130",
-    "postCreatedAt": "2026-12-01T05:13:22.000Z"
+    "id": "2127649979397525698",
+    "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
+    "url": "https://x.com/thsottiaux/status/2127649979397525698",
+    "postCreatedAt": "2026-12-01T06:24:19.000Z"
   },
   "latest": {
-    "reset": null,
+    "reset": {
+      "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
+      "id": "2127647342405054646",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "postCreatedAt": "2026-12-01T06:13:50.000Z",
+      "detectedAt": "2026-12-02T00:32:54.131Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Global reset tomorrow around 4pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Global reset tomorrow around 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     "bankCredit": {
       "version": "835ed93f0e9c918ba28d31e16f39e798c0f7c3238ee5db00edc64fc7486984c5",
       "id": "2125784147889393806",
@@ -46,6 +71,58 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "56365264db063de76c316b2656856cb2a92341f9f60c0125b384f15a1bddc63e",
+      "id": "2127649979397525698",
+      "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
+      "url": "https://x.com/thsottiaux/status/2127649979397525698",
+      "postCreatedAt": "2026-12-01T06:24:19.000Z",
+      "detectedAt": "2026-12-02T00:32:54.132Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
+      "id": "2127647342405054646",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "postCreatedAt": "2026-12-01T06:13:50.000Z",
+      "detectedAt": "2026-12-02T00:32:54.131Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Global reset tomorrow around 4pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Global reset tomorrow around 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "3786ae5c794d75988cc73604a92f98c57d6e3e3c1675bd101664466e7c1249ff",
       "id": "2127630384460668973",
@@ -506,58 +583,6 @@
             "end": null,
             "evidence": "We announced new tools we're developing for cybersecurity today across automated patching and automated red teaming. Watch the recording here https://t.co/fW371aFjB5",
             "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "2732b43e8f7002afa5ee3d3720a66a3370014efcbf52871d64eb02dd4dffeafb",
-      "id": "2120999993079451919",
-      "text": "We shipped some good updates to dots today and the banked reset has been activated and should land in everyones accounts sometime soon!",
-      "url": "https://x.com/thsottiaux/status/2120999993079451919",
-      "postCreatedAt": "2026-11-12T21:59:39.000Z",
-      "detectedAt": "2026-11-13T01:19:53.129Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "We shipped some good updates to dots today and the banked reset has been activated and should land in everyones accounts sometime soon!",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "We shipped some good updates to dots today and the banked reset has been activated and should land in everyones accounts sometime soon!",
-            "note": "讨论、请求、弱判断或否定，不代表已确认的重置"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "c579a4bdbfd63ee59b12e3cbf573c888c235cf951566a35314f55135a2a37573",
-      "id": "2120410480204525936",
-      "text": "Thursday is feeling codexy to me. Perhaps also a good time for a banked reset.",
-      "url": "https://x.com/thsottiaux/status/2120410480204525936",
-      "postCreatedAt": "2026-11-11T06:57:08.000Z",
-      "detectedAt": "2026-11-11T09:52:35.679Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Perhaps also a good time for a banked reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Perhaps also a good time for a banked reset",
-            "note": "原文没有可确定的时间"
           }
         }
       ],
