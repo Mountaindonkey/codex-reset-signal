@@ -3,16 +3,44 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2128238343527989714",
-  "lastCheckedAt": "2026-12-02T21:57:59.888Z",
-  "lastSuccessAt": "2026-12-02T21:57:59.888Z",
-  "lastRunStatus": "checked-9-posts",
-  "postsScanned": 292,
+  "sinceId": "2128395632465576043",
+  "lastCheckedAt": "2026-12-03T21:21:26.478Z",
+  "lastSuccessAt": "2026-12-03T21:21:26.478Z",
+  "lastRunStatus": "checked-3-posts",
+  "postsScanned": 295,
   "matches": [
+    {
+      "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
+      "id": "2128395632465576043",
+      "canonicalId": "2128395632465576043",
+      "text": "My dot just confirmed that the reset is done",
+      "createdAt": "2026-12-03T07:47:17.000Z",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "media": [],
+      "detectedAt": "2026-12-03T21:21:26.478Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "completed",
+          "evidence": "My dot just confirmed that the reset is done",
+          "time": {
+            "kind": "observed",
+            "start": "2026-12-03T07:47:17.000Z",
+            "end": null,
+            "evidence": "My dot just confirmed that the reset is done",
+            "note": "使用公告发布时间；不代表账户实际到账时刻"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions",
+        "email"
+      ],
+      "notifiedAt": "2026-12-03T21:21:26.484Z"
+    },
     {
       "version": "0a1552a748991498534f6749abf189d7abcf26c34faf86d40cf64b31443bca95",
       "id": "2128180097371021400",
-      "canonicalId": "2128180097371021400",
       "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).",
       "createdAt": "2026-12-02T17:30:49.000Z",
       "url": "https://x.com/thsottiaux/status/2128180097371021400",
@@ -32,16 +60,15 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-02T21:57:59.964Z",
       "channels": [
         "github-actions",
         "email"
-      ],
-      "notifiedAt": "2026-12-02T21:57:59.964Z"
+      ]
     },
     {
       "version": "805bd3a30b50edf9294842aa36d51d6ac09556b89e8e0e72a4a74046d70d79f0",
       "id": "2127987172976529572",
-      "canonicalId": "2127987172976529572",
       "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
       "createdAt": "2026-12-02T04:44:12.000Z",
       "url": "https://x.com/thsottiaux/status/2127987172976529572",
@@ -61,11 +88,11 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-02T21:57:59.891Z",
       "channels": [
         "github-actions",
         "email"
-      ],
-      "notifiedAt": "2026-12-02T21:57:59.891Z"
+      ]
     },
     {
       "version": "56365264db063de76c316b2656856cb2a92341f9f60c0125b384f15a1bddc63e",
@@ -550,34 +577,6 @@
         "github-actions",
         "email"
       ]
-    },
-    {
-      "version": "d26e31b1706f8680bd62f6249941231121f97e258c64fe00a068db4f658a9a3b",
-      "id": "2122816458711548126",
-      "text": "@notjazii Team never stops. We'll get it right on all levels one day, in the meantime it's a pretty good jump on all fronts and cheaper/faster.",
-      "createdAt": "2026-11-17T22:17:38.000Z",
-      "url": "https://x.com/thsottiaux/status/2122816458711548126",
-      "media": [],
-      "detectedAt": "2026-11-18T01:43:34.040Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@notjazii Team never stops. We'll get it right on all levels one day, in the meantime it's a pretty good jump on all fronts and cheaper/faster.",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@notjazii Team never stops. We'll get it right on all levels one day, in the meantime it's a pretty good jump on all fronts and cheaper/faster.",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "notifiedAt": "2026-11-18T01:43:34.043Z",
-      "channels": [
-        "github-actions",
-        "email"
-      ]
     }
   ],
   "outbox": [],
@@ -873,14 +872,17 @@
     "2128179727626359204": "1433fc1195f75b71729fc9d9d610805a5c648b20a24f580541401f9b6d28232f",
     "2128180097371021400": "0a1552a748991498534f6749abf189d7abcf26c34faf86d40cf64b31443bca95",
     "2128186557094097294": "1340c0452aaa93a414aeb7b3090e445b4a86dfb0d68f79afe647a5f79cfe511a",
-    "2128238343527989714": "72ab61dcdd9c88e8b66b2d6571375d81d62c4a59019b280950630e9aa7715ec3"
+    "2128238343527989714": "72ab61dcdd9c88e8b66b2d6571375d81d62c4a59019b280950630e9aa7715ec3",
+    "2128316342713385357": "fb41b993da1a9d8216202b597d0e73527080e19edd1ef717c47fa5a8c571db95",
+    "2128319517700841793": "d9c42d8a0d1f00d19c742e67ede450d65b28d2c769572684088ec737b024244f",
+    "2128395632465576043": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf"
   },
   "latestObservedPost": {
-    "id": "2128238343527989714",
-    "canonicalId": "2128238343527989714",
-    "text": "@AdamHoltererer At least we break things less",
-    "createdAt": "2026-12-02T21:22:16.000Z",
-    "url": "https://x.com/thsottiaux/status/2128238343527989714",
+    "id": "2128395632465576043",
+    "canonicalId": "2128395632465576043",
+    "text": "My dot just confirmed that the reset is done",
+    "createdAt": "2026-12-03T07:47:17.000Z",
+    "url": "https://x.com/thsottiaux/status/2128395632465576043",
     "media": []
   },
   "eventParserVersion": 5

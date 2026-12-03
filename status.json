@@ -1,39 +1,39 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T21:58:00.013Z",
+  "updatedAt": "2026-12-03T21:21:26.666Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-02T21:57:59.888Z",
-    "lastSuccessAt": "2026-12-02T21:57:59.888Z",
-    "lastRunStatus": "checked-9-posts"
+    "lastCheckedAt": "2026-12-03T21:21:26.478Z",
+    "lastSuccessAt": "2026-12-03T21:21:26.478Z",
+    "lastRunStatus": "checked-3-posts"
   },
   "latestObservedPost": {
-    "id": "2128238343527989714",
-    "text": "@AdamHoltererer At least we break things less",
-    "url": "https://x.com/thsottiaux/status/2128238343527989714",
-    "postCreatedAt": "2026-12-02T21:22:16.000Z"
+    "id": "2128395632465576043",
+    "text": "My dot just confirmed that the reset is done",
+    "url": "https://x.com/thsottiaux/status/2128395632465576043",
+    "postCreatedAt": "2026-12-03T07:47:17.000Z"
   },
   "latest": {
     "reset": {
-      "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
-      "id": "2127647342405054646",
-      "text": "Global reset tomorrow around 4pm PST. We're so back",
-      "url": "https://x.com/thsottiaux/status/2127647342405054646",
-      "postCreatedAt": "2026-12-01T06:13:50.000Z",
-      "detectedAt": "2026-12-02T00:32:54.131Z",
+      "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
+      "id": "2128395632465576043",
+      "text": "My dot just confirmed that the reset is done",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "postCreatedAt": "2026-12-03T07:47:17.000Z",
+      "detectedAt": "2026-12-03T21:21:26.478Z",
       "events": [
         {
           "type": "reset",
-          "status": "announced",
-          "evidence": "Global reset tomorrow around 4pm PST",
+          "status": "completed",
+          "evidence": "My dot just confirmed that the reset is done",
           "time": {
-            "kind": "unknown",
-            "start": null,
+            "kind": "observed",
+            "start": "2026-12-03T07:47:17.000Z",
             "end": null,
-            "evidence": "Global reset tomorrow around 4pm PST",
-            "note": "同一事件包含多个时间，需要核对原文"
+            "evidence": "My dot just confirmed that the reset is done",
+            "note": "使用公告发布时间；不代表账户实际到账时刻"
           }
         }
       ],
@@ -71,6 +71,32 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
+      "id": "2128395632465576043",
+      "text": "My dot just confirmed that the reset is done",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "postCreatedAt": "2026-12-03T07:47:17.000Z",
+      "detectedAt": "2026-12-03T21:21:26.478Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "completed",
+          "evidence": "My dot just confirmed that the reset is done",
+          "time": {
+            "kind": "observed",
+            "start": "2026-12-03T07:47:17.000Z",
+            "end": null,
+            "evidence": "My dot just confirmed that the reset is done",
+            "note": "使用公告发布时间；不代表账户实际到账时刻"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "0a1552a748991498534f6749abf189d7abcf26c34faf86d40cf64b31443bca95",
       "id": "2128180097371021400",
@@ -556,32 +582,6 @@
             "start": null,
             "end": null,
             "evidence": "One of the funny reasons for the difference in vibes between the influencers and the crowd today on 6.2 Sol/Astra is that we gave a few folks access a while ago and then made a lot of changes in the last 3-4 days and I'm pretty sure no re-testing was done within those days and the videos were produced last week.\n\nDon't get me wrong, while the models are a hefty jump compared to their GPT predecessors, they are by no means perfect and there are a few things the teams are excited for the models to get better at in future iterations in terms of taste and niceness of use. Love all the feedback and we hear you!",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "d26e31b1706f8680bd62f6249941231121f97e258c64fe00a068db4f658a9a3b",
-      "id": "2122816458711548126",
-      "text": "@notjazii Team never stops. We'll get it right on all levels one day, in the meantime it's a pretty good jump on all fronts and cheaper/faster.",
-      "url": "https://x.com/thsottiaux/status/2122816458711548126",
-      "postCreatedAt": "2026-11-17T22:17:38.000Z",
-      "detectedAt": "2026-11-18T01:43:34.040Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@notjazii Team never stops. We'll get it right on all levels one day, in the meantime it's a pretty good jump on all fronts and cheaper/faster.",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@notjazii Team never stops. We'll get it right on all levels one day, in the meantime it's a pretty good jump on all fronts and cheaper/faster.",
             "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
           }
         }
