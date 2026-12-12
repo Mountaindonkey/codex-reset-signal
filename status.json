@@ -1,39 +1,50 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T09:57:08.946Z",
+  "updatedAt": "2026-12-12T03:01:38.450Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-11T09:57:08.942Z",
-    "lastSuccessAt": "2026-12-11T09:57:08.942Z",
-    "lastRunStatus": "checked-2-posts"
+    "lastCheckedAt": "2026-12-12T03:01:38.119Z",
+    "lastSuccessAt": "2026-12-12T03:01:38.119Z",
+    "lastRunStatus": "checked-17-posts"
   },
   "latestObservedPost": {
-    "id": "2131157105940038072",
-    "text": "What else should we improvel?",
-    "url": "https://x.com/thsottiaux/status/2131157105940038072",
-    "postCreatedAt": "2026-12-10T22:40:23.000Z"
+    "id": "2131577990144569588",
+    "text": "@keegabit !!",
+    "url": "https://x.com/thsottiaux/status/2131577990144569588",
+    "postCreatedAt": "2026-12-12T02:32:50.000Z"
   },
   "latest": {
     "reset": {
-      "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
-      "id": "2128395632465576043",
-      "text": "My dot just confirmed that the reset is done",
-      "url": "https://x.com/thsottiaux/status/2128395632465576043",
-      "postCreatedAt": "2026-12-03T07:47:17.000Z",
-      "detectedAt": "2026-12-03T21:21:26.478Z",
+      "version": "daa96528cf68c40a3a04a44668404b7132c3c71b6ff31cdc3e6fe4519d7e8185",
+      "id": "2131494304573215049",
+      "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
+      "url": "https://x.com/thsottiaux/status/2131494304573215049",
+      "postCreatedAt": "2026-12-11T21:00:18.000Z",
+      "detectedAt": "2026-12-12T03:01:38.119Z",
       "events": [
         {
-          "type": "reset",
-          "status": "completed",
-          "evidence": "My dot just confirmed that the reset is done",
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀",
           "time": {
-            "kind": "observed",
-            "start": "2026-12-03T07:47:17.000Z",
+            "kind": "unknown",
+            "start": null,
             "end": null,
-            "evidence": "My dot just confirmed that the reset is done",
-            "note": "使用公告发布时间；不代表账户实际到账时刻"
+            "evidence": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "Reset lands by 8pm PST",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-12T04:00:00.000Z",
+            "end": null,
+            "evidence": "8pm PST"
           }
         }
       ],
@@ -71,6 +82,147 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "e08c30c59277d84efbb1579e43502260a7df4aee042447c3f1fb5cc65ff59c0a",
+      "id": "2131498097675243777",
+      "text": "@shownotover Silly goose. Try it first. We also have 3X usage in the plans!",
+      "url": "https://x.com/thsottiaux/status/2131498097675243777",
+      "postCreatedAt": "2026-12-11T21:15:22.000Z",
+      "detectedAt": "2026-12-12T03:01:38.119Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@shownotover Silly goose. Try it first. We also have 3X usage in the plans!",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@shownotover Silly goose. Try it first. We also have 3X usage in the plans!",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "daa96528cf68c40a3a04a44668404b7132c3c71b6ff31cdc3e6fe4519d7e8185",
+      "id": "2131494304573215049",
+      "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
+      "url": "https://x.com/thsottiaux/status/2131494304573215049",
+      "postCreatedAt": "2026-12-11T21:00:18.000Z",
+      "detectedAt": "2026-12-12T03:01:38.119Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "Reset lands by 8pm PST",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-12T04:00:00.000Z",
+            "end": null,
+            "evidence": "8pm PST"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "638159076019c3627be564cb5169ce7ab4401606823d77a04b925fb45cd3ac3a",
+      "id": "2131491903376175315",
+      "text": "When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one of the most fun launches to work on in a while.\n\nEveryone internally also got quite distracted making games.",
+      "url": "https://x.com/thsottiaux/status/2131491903376175315",
+      "postCreatedAt": "2026-12-11T20:50:45.000Z",
+      "detectedAt": "2026-12-12T03:01:38.083Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one of the most fun launches to work on in a while.\n\nEveryone internally also got quite distracted making games.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one of the most fun launches to work on in a while.\n\nEveryone internally also got quite distracted making games.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "2b3ea1de2f50c5d96e1713a9bf6ac7d4d1cb92fd98f7cd7c95135333e2127564",
+      "id": "2131473806346813510",
+      "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, where GPT-6.3 Astra will go further, explore more and potentially work for days on your hardest tasks.",
+      "url": "https://x.com/thsottiaux/status/2131473806346813510",
+      "postCreatedAt": "2026-12-11T19:38:50.000Z",
+      "detectedAt": "2026-12-12T03:01:38.083Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, where GPT-6.3 Astra will go further, explore more and potentially work for days on your hardest tasks.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, where GPT-6.3 Astra will go further, explore more and potentially work for days on your hardest tasks.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "cf8029f0a6cb843994e0fdcde51de3d54a7286bae768141d376c5bfad214819c",
+      "id": "2131467464085262744",
+      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also incredibly affordable on task / cost basis. I cannot wait for you all to try it.\n\nAnd with 3X usage in the paid plans compared to previous Astra models so that you can use this all day.\n\nhttps://t.co/Zk7BcaFXMw",
+      "url": "https://x.com/thsottiaux/status/2131467464085262744",
+      "postCreatedAt": "2026-12-11T19:13:38.000Z",
+      "detectedAt": "2026-12-12T03:01:38.082Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also incredibly affordable on task / cost basis. I cannot wait for you all to try it.\n\nAnd with 3X usage in the paid plans compared to previous Astra models so that you can use this all day.\n\nhttps://t.co/Zk7BcaFXMw",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also incredibly affordable on task / cost basis. I cannot wait for you all to try it.\n\nAnd with 3X usage in the paid plans compared to previous Astra models so that you can use this all day.\n\nhttps://t.co/Zk7BcaFXMw",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
       "id": "2128395632465576043",
@@ -452,136 +604,6 @@
             "start": null,
             "end": null,
             "evidence": "Team is crazy enough to think they can succeed at improving the experience used by 1.2B users in place. Let's see if the strategy plays out.",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "a320ef3957d0f0a24c09bd89796f926cf1dd0ef051aa88633fe05bde6c9c5457",
-      "id": "2123556256392847657",
-      "text": "Heads up, we’re starting to test dots with a small number of ChatGPT Plus users. Looking forward to the continued feedback as we expand and I’m recently seeing a lot more positives around how good the proactivity has been after many improvements. \n\nWe’re also bringing dots to all ChatGPT Business Standard users. Rollout will start today.",
-      "url": "https://x.com/thsottiaux/status/2123556256392847657",
-      "postCreatedAt": "2026-11-19T23:17:19.000Z",
-      "detectedAt": "2026-11-20T03:59:31.671Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Heads up, we’re starting to test dots with a small number of ChatGPT Plus users. Looking forward to the continued feedback as we expand and I’m recently seeing a lot more positives around how good the proactivity has been after many improvements. \n\nWe’re also bringing dots to all ChatGPT Business Standard users. Rollout will start today.",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Heads up, we’re starting to test dots with a small number of ChatGPT Plus users. Looking forward to the continued feedback as we expand and I’m recently seeing a lot more positives around how good the proactivity has been after many improvements. \n\nWe’re also bringing dots to all ChatGPT Business Standard users. Rollout will start today.",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "963704788715d05a53e4d4da2af59baf4b2306d7cde38262b2e4deef65d6c4d1",
-      "id": "2123527849403674729",
-      "text": "@theo I still count 6 weeks in the year",
-      "url": "https://x.com/thsottiaux/status/2123527849403674729",
-      "postCreatedAt": "2026-11-19T21:24:27.000Z",
-      "detectedAt": "2026-11-19T23:14:19.854Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@theo I still count 6 weeks in the year",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@theo I still count 6 weeks in the year",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "08408a0dda1caa9595d145cff88369ab5ee9a9a4707aa973e26b529e5814927a",
-      "id": "2123505331531882923",
-      "text": "Tokens go brrrrrr. Going to need more compute.",
-      "url": "https://x.com/thsottiaux/status/2123505331531882923",
-      "postCreatedAt": "2026-11-19T19:54:58.000Z",
-      "detectedAt": "2026-11-19T23:14:19.854Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Tokens go brrrrrr. Going to need more compute.",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Tokens go brrrrrr. Going to need more compute.",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "a24ba6fd0d48db63ed8ba8ec0b370b59ce9bcd31fc42aded3f0e8b0e43eff2bc",
-      "id": "2123113107048501273",
-      "text": "How is 6.2 Sol treating you today?",
-      "url": "https://x.com/thsottiaux/status/2123113107048501273",
-      "postCreatedAt": "2026-11-18T17:56:24.000Z",
-      "detectedAt": "2026-11-18T18:02:08.940Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "How is 6.2 Sol treating you today?",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "How is 6.2 Sol treating you today?",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "de39e38a4257079e777d79a79378972f87e0b46e62468cea1e836524f52fea41",
-      "id": "2122929634916679820",
-      "text": "One of the funny reasons for the difference in vibes between the influencers and the crowd today on 6.2 Sol/Astra is that we gave a few folks access a while ago and then made a lot of changes in the last 3-4 days and I'm pretty sure no re-testing was done within those days and the videos were produced last week.\n\nDon't get me wrong, while the models are a hefty jump compared to their GPT predecessors, they are by no means perfect and there are a few things the teams are excited for the models to get better at in future iterations in terms of taste and niceness of use. Love all the feedback and we hear you!",
-      "url": "https://x.com/thsottiaux/status/2122929634916679820",
-      "postCreatedAt": "2026-11-18T05:47:21.000Z",
-      "detectedAt": "2026-11-18T09:11:57.011Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "One of the funny reasons for the difference in vibes between the influencers and the crowd today on 6.2 Sol/Astra is that we gave a few folks access a while ago and then made a lot of changes in the last 3-4 days and I'm pretty sure no re-testing was done within those days and the videos were produced last week.\n\nDon't get me wrong, while the models are a hefty jump compared to their GPT predecessors, they are by no means perfect and there are a few things the teams are excited for the models to get better at in future iterations in terms of taste and niceness of use. Love all the feedback and we hear you!",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "One of the funny reasons for the difference in vibes between the influencers and the crowd today on 6.2 Sol/Astra is that we gave a few folks access a while ago and then made a lot of changes in the last 3-4 days and I'm pretty sure no re-testing was done within those days and the videos were produced last week.\n\nDon't get me wrong, while the models are a hefty jump compared to their GPT predecessors, they are by no means perfect and there are a few things the teams are excited for the models to get better at in future iterations in terms of taste and niceness of use. Love all the feedback and we hear you!",
             "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
           }
         }
