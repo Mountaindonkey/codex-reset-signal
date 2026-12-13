@@ -3,16 +3,73 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2131982894872789205",
-  "lastCheckedAt": "2026-12-13T07:20:36.185Z",
-  "lastSuccessAt": "2026-12-13T07:20:36.185Z",
-  "lastRunStatus": "checked-24-posts",
-  "postsScanned": 357,
+  "sinceId": "2132242249937494486",
+  "lastCheckedAt": "2026-12-13T22:57:37.332Z",
+  "lastSuccessAt": "2026-12-13T22:57:37.332Z",
+  "lastRunStatus": "checked-9-posts",
+  "postsScanned": 366,
   "matches": [
+    {
+      "version": "0f3581c4c0757758fa98ebfbd7c2d53b844030b55004afe8c49da565e019e2f2",
+      "id": "2132228712339001574",
+      "canonicalId": "2132228712339001574",
+      "text": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
+      "createdAt": "2026-12-13T21:38:34.000Z",
+      "url": "https://x.com/thsottiaux/status/2132228712339001574",
+      "media": [],
+      "detectedAt": "2026-12-13T22:57:37.332Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions",
+        "email"
+      ],
+      "notifiedAt": "2026-12-13T22:57:37.488Z"
+    },
+    {
+      "version": "174149b930935950f14f6be9b171e6c22210cc408e8ddcfbb6b35486d05bfcb5",
+      "id": "2132177882277662828",
+      "canonicalId": "2132177882277662828",
+      "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
+      "createdAt": "2026-12-13T18:16:35.000Z",
+      "url": "https://x.com/thsottiaux/status/2132177882277662828",
+      "media": [],
+      "detectedAt": "2026-12-13T22:57:37.331Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions",
+        "email"
+      ],
+      "notifiedAt": "2026-12-13T22:57:37.336Z"
+    },
     {
       "version": "df5a6854843b66e2aebc2bff30b90f8f84d5921959078ca9861c4769f92e514c",
       "id": "2131853249791828287",
-      "canonicalId": "2131853249791828287",
       "text": "This was not real, but now it's real with GPT-6.3 Astra",
       "createdAt": "2026-12-12T20:46:37.000Z",
       "url": "https://x.com/thsottiaux/status/2131853249791828287",
@@ -32,16 +89,15 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-13T07:20:36.407Z",
       "channels": [
         "github-actions",
         "email"
-      ],
-      "notifiedAt": "2026-12-13T07:20:36.407Z"
+      ]
     },
     {
       "version": "be40cb128ae8e1b475a5a29da97896dece3a22d23589e584a779596f82b70efb",
       "id": "2131850404975788448",
-      "canonicalId": "2131850404975788448",
       "text": "@zoedotai Talking about 5h limit on Plus 20 plan?",
       "createdAt": "2026-12-12T20:35:19.000Z",
       "url": "https://x.com/thsottiaux/status/2131850404975788448",
@@ -61,11 +117,11 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-13T07:20:36.190Z",
       "channels": [
         "github-actions",
         "email"
-      ],
-      "notifiedAt": "2026-12-13T07:20:36.190Z"
+      ]
     },
     {
       "version": "6b31256156d65e4b2c5bea17587fe494daf2b2a92bb118f0957ac4d63132a5be",
@@ -541,70 +597,6 @@
         "github-actions",
         "email"
       ]
-    },
-    {
-      "version": "32a130c0595644f77981f44d5d1e69137e544076870d3fa68c08a30cfd64acef",
-      "id": "2124998553856844186",
-      "text": "You should feel a significant jump in quality of answers on ChatGPT once rolled out to you.\n\nTogether with all the investments we are making across simplifying the app, making it faster and merging chat & work, it's going to be quite the improvement in day to day experience by the end of the year.",
-      "createdAt": "2026-11-23T22:48:30.000Z",
-      "url": "https://x.com/thsottiaux/status/2124998553856844186",
-      "media": [],
-      "detectedAt": "2026-11-24T06:23:07.847Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "You should feel a significant jump in quality of answers on ChatGPT once rolled out to you.\n\nTogether with all the investments we are making across simplifying the app, making it faster and merging chat & work, it's going to be quite the improvement in day to day experience by the end of the year.",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "You should feel a significant jump in quality of answers on ChatGPT once rolled out to you.\n\nTogether with all the investments we are making across simplifying the app, making it faster and merging chat & work, it's going to be quite the improvement in day to day experience by the end of the year.",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "notifiedAt": "2026-11-24T06:23:07.851Z",
-      "channels": [
-        "github-actions",
-        "email"
-      ]
-    },
-    {
-      "version": "32bb47b98de764cbbd3c2299b0a020868decb6f38830333503c0054413c9e9fd",
-      "id": "2124922313019953319",
-      "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tuned 👀 https://t.co/Lw8q9Qw00r",
-      "createdAt": "2026-11-23T17:45:33.000Z",
-      "url": "https://x.com/thsottiaux/status/2124922313019953319",
-      "media": [
-        {
-          "mediaKey": "2124922054965411840",
-          "type": "gif",
-          "url": "https://video.twimg.com/tweet_video/HX09WcWbQAANyzi.mp4",
-          "previewImageUrl": "https://pbs.twimg.com/tweet_video_thumb/HX09WcWbQAANyzi.jpg",
-          "altText": null
-        }
-      ],
-      "detectedAt": "2026-11-23T22:38:52.777Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tuned 👀 https://t.co/Lw8q9Qw00r",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tuned 👀 https://t.co/Lw8q9Qw00r",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "notifiedAt": "2026-11-23T22:38:52.781Z",
-      "channels": [
-        "github-actions",
-        "email"
-      ]
     }
   ],
   "outbox": [],
@@ -965,14 +957,23 @@
     "2131944016975696273": "f59abe1e466bbdae4a2866a7a29247a6564c012c534aeb850ae7226fcb46f1a5",
     "2131976928626381096": "38f8e8c363be1cbaff9bbebb32fe20450946fdc0d0cca010bf717feda886014f",
     "2131981965352116608": "ab68850ce52e9e0b2c01360ee96987149ebaad78b23dfb7585f009edba4cfb82",
-    "2131982894872789205": "0a87001870cf3431c5f77e1dc9e508ee4f29de5f5c3985b95263f06395b74ae1"
+    "2131982894872789205": "0a87001870cf3431c5f77e1dc9e508ee4f29de5f5c3985b95263f06395b74ae1",
+    "2132177882277662828": "174149b930935950f14f6be9b171e6c22210cc408e8ddcfbb6b35486d05bfcb5",
+    "2132228353155649680": "3e66d3524c449efb0fe1d74efd88eb7e4272b9512d30aa65f1231835ebfcbf3a",
+    "2132228425872199909": "f721ea8e680ec76737e3e528aef0d38d52083f2b4db274366dc8316072f391cf",
+    "2132228712339001574": "0f3581c4c0757758fa98ebfbd7c2d53b844030b55004afe8c49da565e019e2f2",
+    "2132228983186162023": "b22f0454403e49a910ec14452a5141dfcde13d12ef0190864c55cde79a39bc74",
+    "2132237310758633485": "c6eb0094bc2454aeb61fe0f5d838355807d5c39710b97b4d476a0f06606a9c95",
+    "2132238759802675613": "d1575c101972a4a0718077db5611cc05838352e20602452cde315b732c6875ef",
+    "2132239810144477510": "2fcfddd6ba65b1598c79fbc8aaa49b27e824a4801a7b6798a7abd5a37cfcc1ad",
+    "2132242249937494486": "a78e63f914ffc50cd1e4d122c5b29d19275c80895c22765cb34d440ff13c282e"
   },
   "latestObservedPost": {
-    "id": "2131982894872789205",
-    "canonicalId": "2131982894872789205",
-    "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
-    "createdAt": "2026-12-13T05:21:47.000Z",
-    "url": "https://x.com/thsottiaux/status/2131982894872789205",
+    "id": "2132242249937494486",
+    "canonicalId": "2132242249937494486",
+    "text": "@vxbe_dev Thanks!",
+    "createdAt": "2026-12-13T22:32:22.000Z",
+    "url": "https://x.com/thsottiaux/status/2132242249937494486",
     "media": []
   },
   "eventParserVersion": 5

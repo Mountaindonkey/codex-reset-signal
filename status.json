@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T07:20:36.539Z",
+  "updatedAt": "2026-12-13T22:57:37.577Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-13T07:20:36.185Z",
-    "lastSuccessAt": "2026-12-13T07:20:36.185Z",
-    "lastRunStatus": "checked-24-posts"
+    "lastCheckedAt": "2026-12-13T22:57:37.332Z",
+    "lastSuccessAt": "2026-12-13T22:57:37.332Z",
+    "lastRunStatus": "checked-9-posts"
   },
   "latestObservedPost": {
-    "id": "2131982894872789205",
-    "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
-    "url": "https://x.com/thsottiaux/status/2131982894872789205",
-    "postCreatedAt": "2026-12-13T05:21:47.000Z"
+    "id": "2132242249937494486",
+    "text": "@vxbe_dev Thanks!",
+    "url": "https://x.com/thsottiaux/status/2132242249937494486",
+    "postCreatedAt": "2026-12-13T22:32:22.000Z"
   },
   "latest": {
     "reset": {
@@ -71,6 +71,58 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "0f3581c4c0757758fa98ebfbd7c2d53b844030b55004afe8c49da565e019e2f2",
+      "id": "2132228712339001574",
+      "text": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
+      "url": "https://x.com/thsottiaux/status/2132228712339001574",
+      "postCreatedAt": "2026-12-13T21:38:34.000Z",
+      "detectedAt": "2026-12-13T22:57:37.332Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "174149b930935950f14f6be9b171e6c22210cc408e8ddcfbb6b35486d05bfcb5",
+      "id": "2132177882277662828",
+      "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
+      "url": "https://x.com/thsottiaux/status/2132177882277662828",
+      "postCreatedAt": "2026-12-13T18:16:35.000Z",
+      "detectedAt": "2026-12-13T22:57:37.331Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "df5a6854843b66e2aebc2bff30b90f8f84d5921959078ca9861c4769f92e514c",
       "id": "2131853249791828287",
@@ -542,58 +594,6 @@
             "end": "2027-01-01T08:00:00.000Z",
             "evidence": "Dec 31",
             "note": "按配置假设原文时区为 America/Los_Angeles"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "32a130c0595644f77981f44d5d1e69137e544076870d3fa68c08a30cfd64acef",
-      "id": "2124998553856844186",
-      "text": "You should feel a significant jump in quality of answers on ChatGPT once rolled out to you.\n\nTogether with all the investments we are making across simplifying the app, making it faster and merging chat & work, it's going to be quite the improvement in day to day experience by the end of the year.",
-      "url": "https://x.com/thsottiaux/status/2124998553856844186",
-      "postCreatedAt": "2026-11-23T22:48:30.000Z",
-      "detectedAt": "2026-11-24T06:23:07.847Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "You should feel a significant jump in quality of answers on ChatGPT once rolled out to you.\n\nTogether with all the investments we are making across simplifying the app, making it faster and merging chat & work, it's going to be quite the improvement in day to day experience by the end of the year.",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "You should feel a significant jump in quality of answers on ChatGPT once rolled out to you.\n\nTogether with all the investments we are making across simplifying the app, making it faster and merging chat & work, it's going to be quite the improvement in day to day experience by the end of the year.",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "32bb47b98de764cbbd3c2299b0a020868decb6f38830333503c0054413c9e9fd",
-      "id": "2124922313019953319",
-      "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tuned 👀 https://t.co/Lw8q9Qw00r",
-      "url": "https://x.com/thsottiaux/status/2124922313019953319",
-      "postCreatedAt": "2026-11-23T17:45:33.000Z",
-      "detectedAt": "2026-11-23T22:38:52.777Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tuned 👀 https://t.co/Lw8q9Qw00r",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tuned 👀 https://t.co/Lw8q9Qw00r",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
           }
         }
       ],
