@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T17:57:42.127Z",
+  "updatedAt": "2026-12-13T07:20:36.539Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-12T17:57:41.934Z",
-    "lastSuccessAt": "2026-12-12T17:57:41.934Z",
-    "lastRunStatus": "checked-7-posts"
+    "lastCheckedAt": "2026-12-13T07:20:36.185Z",
+    "lastSuccessAt": "2026-12-13T07:20:36.185Z",
+    "lastRunStatus": "checked-24-posts"
   },
   "latestObservedPost": {
-    "id": "2131669589620891663",
-    "text": "@synthwavedd Agree. But also GPT-6.3 Astra",
-    "url": "https://x.com/thsottiaux/status/2131669589620891663",
-    "postCreatedAt": "2026-12-12T08:36:49.000Z"
+    "id": "2131982894872789205",
+    "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+    "url": "https://x.com/thsottiaux/status/2131982894872789205",
+    "postCreatedAt": "2026-12-13T05:21:47.000Z"
   },
   "latest": {
     "reset": {
@@ -71,6 +71,58 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "df5a6854843b66e2aebc2bff30b90f8f84d5921959078ca9861c4769f92e514c",
+      "id": "2131853249791828287",
+      "text": "This was not real, but now it's real with GPT-6.3 Astra",
+      "url": "https://x.com/thsottiaux/status/2131853249791828287",
+      "postCreatedAt": "2026-12-12T20:46:37.000Z",
+      "detectedAt": "2026-12-13T07:20:36.185Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "This was not real, but now it's real with GPT-6.3 Astra",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "This was not real, but now it's real with GPT-6.3 Astra",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "be40cb128ae8e1b475a5a29da97896dece3a22d23589e584a779596f82b70efb",
+      "id": "2131850404975788448",
+      "text": "@zoedotai Talking about 5h limit on Plus 20 plan?",
+      "url": "https://x.com/thsottiaux/status/2131850404975788448",
+      "postCreatedAt": "2026-12-12T20:35:19.000Z",
+      "detectedAt": "2026-12-13T07:20:36.185Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@zoedotai Talking about 5h limit on Plus 20 plan?",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@zoedotai Talking about 5h limit on Plus 20 plan?",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "6b31256156d65e4b2c5bea17587fe494daf2b2a92bb118f0957ac4d63132a5be",
       "id": "2131634402371518654",
@@ -541,58 +593,6 @@
             "start": null,
             "end": null,
             "evidence": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tuned 👀 https://t.co/Lw8q9Qw00r",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "213256bedba121f2bc4fdf705714c7c199577492cd16f3361bb8e8f86a781db5",
-      "id": "2124322968499282388",
-      "text": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requires attention and is not quite there?",
-      "url": "https://x.com/thsottiaux/status/2124322968499282388",
-      "postCreatedAt": "2026-11-22T02:03:58.000Z",
-      "detectedAt": "2026-11-22T08:49:12.971Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requires attention and is not quite there?",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requires attention and is not quite there?",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "83154c9c2dccaa2c5f9971a5786343fb0e57719d1453a26361aab2cbb7136cf4",
-      "id": "2123997735326232775",
-      "text": "We’ve been messing around a bit and inadvertently created an experience that’s a bit too fun internally and now everyone is just having fun instead of working. We might not recover from this.",
-      "url": "https://x.com/thsottiaux/status/2123997735326232775",
-      "postCreatedAt": "2026-11-21T04:31:36.000Z",
-      "detectedAt": "2026-11-21T08:48:22.321Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "We’ve been messing around a bit and inadvertently created an experience that’s a bit too fun internally and now everyone is just having fun instead of working. We might not recover from this.",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "We’ve been messing around a bit and inadvertently created an experience that’s a bit too fun internally and now everyone is just having fun instead of working. We might not recover from this.",
             "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
           }
         }
