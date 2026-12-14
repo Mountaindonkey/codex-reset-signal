@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T22:57:37.577Z",
+  "updatedAt": "2026-12-14T10:29:12.339Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-13T22:57:37.332Z",
-    "lastSuccessAt": "2026-12-13T22:57:37.332Z",
-    "lastRunStatus": "checked-9-posts"
+    "lastCheckedAt": "2026-12-14T10:29:12.097Z",
+    "lastSuccessAt": "2026-12-14T10:29:12.097Z",
+    "lastRunStatus": "checked-8-posts"
   },
   "latestObservedPost": {
-    "id": "2132242249937494486",
-    "text": "@vxbe_dev Thanks!",
-    "url": "https://x.com/thsottiaux/status/2132242249937494486",
-    "postCreatedAt": "2026-12-13T22:32:22.000Z"
+    "id": "2132383076655477167",
+    "text": "@follistatindev @xQc @AnthropicAI @claudeai That was Thariq lol",
+    "url": "https://x.com/thsottiaux/status/2132383076655477167",
+    "postCreatedAt": "2026-12-14T07:51:57.000Z"
   },
   "latest": {
     "reset": {
@@ -43,23 +43,50 @@
       "origin": "live"
     },
     "bankCredit": {
-      "version": "835ed93f0e9c918ba28d31e16f39e798c0f7c3238ee5db00edc64fc7486984c5",
-      "id": "2125784147889393806",
-      "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of your plan’s usage allowance. Comparing to last week, you will reach your limits 40% faster on GPT-6.2 Astra and 25% faster on Sol. You should still see these go further in usage compared to 6 Astra and 6.1 Sol. Other models weren’t affected, and we won’t charge you for the difference on past usage.\n\nAs a small token to apologize for the mistake, we’ll be adding one banked reset for everyone on Go, Plus, Pro, and Business.",
-      "url": "https://x.com/thsottiaux/status/2125784147889393806",
-      "postCreatedAt": "2026-11-26T02:50:10.000Z",
-      "detectedAt": "2026-11-26T02:57:35.771Z",
+      "version": "history:2096035437299237298",
+      "id": "2096035437299237298",
+      "text": "Because we are beyond happy to have Astra rolled out today ahead of schedule and you have been super patient with us (not really, but it’s ok!)… we will do the full banked reset today too for all Plus, Pro and Business users. Lands end of day. Happy Astra day and enjoy a phenomenal weekend. PS: If you create the account or upgrade before 8pm PT you will get it too. Still time!",
+      "url": "https://x.com/thsottiaux/status/2096035437299237298",
+      "postCreatedAt": "2026-09-05T00:39:25.364Z",
+      "detectedAt": "2026-09-09T08:30:00.000Z",
       "events": [
         {
           "type": "bank_credit",
           "status": "announced",
-          "evidence": "As a small token to apologize for the mistake, we’ll be adding one banked reset for everyone on Go, Plus, Pro, and Business",
+          "evidence": "we will do the full banked reset today too for all Plus, Pro and Business users",
           "time": {
             "kind": "unknown",
             "start": null,
             "end": null,
-            "evidence": "As a small token to apologize for the mistake, we’ll be adding one banked reset for everyone on Go, Plus, Pro, and Business",
-            "note": "原文没有可确定的时间"
+            "evidence": "Lands end of day",
+            "note": "Banked reset was promised by end of day, but no safe exact landing time is stated. The separate 8pm PT time is an eligibility cutoff for account creation or upgrade, not the bank-credit landing time."
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "historical_seed"
+    },
+    "bankExpiry": null
+  },
+  "recent": [
+    {
+      "version": "0162e8c710817767abe9954349248f61c6623fee84894d6e979af16110cac6a9",
+      "id": "2132339597275463889",
+      "text": "Will select randomly from DMs over next hour.",
+      "url": "https://x.com/thsottiaux/status/2132339597275463889",
+      "postCreatedAt": "2026-12-14T04:59:11.000Z",
+      "detectedAt": "2026-12-14T10:29:12.097Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Will select randomly from DMs over next hour.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Will select randomly from DMs over next hour.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
           }
         }
       ],
@@ -68,9 +95,58 @@
       ],
       "origin": "live"
     },
-    "bankExpiry": null
-  },
-  "recent": [
+    {
+      "version": "93fed491c4d635df9f4bfe438ea1d7e0094790af8b5e15832ac22e1b72a6315b",
+      "id": "2132339476580172101",
+      "text": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out.",
+      "url": "https://x.com/thsottiaux/status/2132339476580172101",
+      "postCreatedAt": "2026-12-14T04:58:42.000Z",
+      "detectedAt": "2026-12-14T10:29:12.097Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "1028d3bd4d5e10b53f5e728902c5eb7efebfc56aca4871416cfde7d8de523631",
+      "id": "2132328102026199477",
+      "text": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
+      "url": "https://x.com/thsottiaux/status/2132328102026199477",
+      "postCreatedAt": "2026-12-14T04:13:30.000Z",
+      "detectedAt": "2026-12-14T10:29:12.097Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "0f3581c4c0757758fa98ebfbd7c2d53b844030b55004afe8c49da565e019e2f2",
       "id": "2132228712339001574",
@@ -516,84 +592,6 @@
             "end": null,
             "evidence": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally.",
             "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "6b5790d016ebf63d0312e82650f7121dca62394f9536fe0b60d437633f237fe2",
-      "id": "2125853628250599730",
-      "text": "Banked reset is online",
-      "url": "https://x.com/thsottiaux/status/2125853628250599730",
-      "postCreatedAt": "2026-11-26T07:26:16.000Z",
-      "detectedAt": "2026-11-26T11:55:39.209Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Banked reset is online",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Banked reset is online",
-            "note": "原文没有可确定的时间"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "835ed93f0e9c918ba28d31e16f39e798c0f7c3238ee5db00edc64fc7486984c5",
-      "id": "2125784147889393806",
-      "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of your plan’s usage allowance. Comparing to last week, you will reach your limits 40% faster on GPT-6.2 Astra and 25% faster on Sol. You should still see these go further in usage compared to 6 Astra and 6.1 Sol. Other models weren’t affected, and we won’t charge you for the difference on past usage.\n\nAs a small token to apologize for the mistake, we’ll be adding one banked reset for everyone on Go, Plus, Pro, and Business.",
-      "url": "https://x.com/thsottiaux/status/2125784147889393806",
-      "postCreatedAt": "2026-11-26T02:50:10.000Z",
-      "detectedAt": "2026-11-26T02:57:35.771Z",
-      "events": [
-        {
-          "type": "bank_credit",
-          "status": "announced",
-          "evidence": "As a small token to apologize for the mistake, we’ll be adding one banked reset for everyone on Go, Plus, Pro, and Business",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "As a small token to apologize for the mistake, we’ll be adding one banked reset for everyone on Go, Plus, Pro, and Business",
-            "note": "原文没有可确定的时间"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "4992692a2d865c3ca16db2c7827b29ea0c482677e1b5ce6993a1628eb339e922",
-      "id": "2125299248782778588",
-      "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31. Have fun!",
-      "url": "https://x.com/thsottiaux/status/2125299248782778588",
-      "postCreatedAt": "2026-11-24T18:43:21.000Z",
-      "detectedAt": "2026-11-25T01:59:21.213Z",
-      "events": [
-        {
-          "type": "bank_credit",
-          "status": "scheduled",
-          "evidence": "We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31",
-          "time": {
-            "kind": "date",
-            "start": "2026-12-31T08:00:00.000Z",
-            "end": "2027-01-01T08:00:00.000Z",
-            "evidence": "Dec 31",
-            "note": "按配置假设原文时区为 America/Los_Angeles"
           }
         }
       ],

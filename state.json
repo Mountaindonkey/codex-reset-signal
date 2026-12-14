@@ -3,16 +3,102 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2132242249937494486",
-  "lastCheckedAt": "2026-12-13T22:57:37.332Z",
-  "lastSuccessAt": "2026-12-13T22:57:37.332Z",
-  "lastRunStatus": "checked-9-posts",
-  "postsScanned": 366,
+  "sinceId": "2132383076655477167",
+  "lastCheckedAt": "2026-12-14T10:29:12.097Z",
+  "lastSuccessAt": "2026-12-14T10:29:12.097Z",
+  "lastRunStatus": "checked-8-posts",
+  "postsScanned": 374,
   "matches": [
+    {
+      "version": "0162e8c710817767abe9954349248f61c6623fee84894d6e979af16110cac6a9",
+      "id": "2132339597275463889",
+      "canonicalId": "2132339597275463889",
+      "text": "Will select randomly from DMs over next hour.",
+      "createdAt": "2026-12-14T04:59:11.000Z",
+      "url": "https://x.com/thsottiaux/status/2132339597275463889",
+      "media": [],
+      "detectedAt": "2026-12-14T10:29:12.097Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Will select randomly from DMs over next hour.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Will select randomly from DMs over next hour.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions",
+        "email"
+      ],
+      "notifiedAt": "2026-12-14T10:29:12.289Z"
+    },
+    {
+      "version": "93fed491c4d635df9f4bfe438ea1d7e0094790af8b5e15832ac22e1b72a6315b",
+      "id": "2132339476580172101",
+      "canonicalId": "2132339476580172101",
+      "text": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out.",
+      "createdAt": "2026-12-14T04:58:42.000Z",
+      "url": "https://x.com/thsottiaux/status/2132339476580172101",
+      "media": [],
+      "detectedAt": "2026-12-14T10:29:12.097Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions",
+        "email"
+      ],
+      "notifiedAt": "2026-12-14T10:29:12.241Z"
+    },
+    {
+      "version": "1028d3bd4d5e10b53f5e728902c5eb7efebfc56aca4871416cfde7d8de523631",
+      "id": "2132328102026199477",
+      "canonicalId": "2132328102026199477",
+      "text": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
+      "createdAt": "2026-12-14T04:13:30.000Z",
+      "url": "https://x.com/thsottiaux/status/2132328102026199477",
+      "media": [],
+      "detectedAt": "2026-12-14T10:29:12.097Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions",
+        "email"
+      ],
+      "notifiedAt": "2026-12-14T10:29:12.101Z"
+    },
     {
       "version": "0f3581c4c0757758fa98ebfbd7c2d53b844030b55004afe8c49da565e019e2f2",
       "id": "2132228712339001574",
-      "canonicalId": "2132228712339001574",
       "text": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
       "createdAt": "2026-12-13T21:38:34.000Z",
       "url": "https://x.com/thsottiaux/status/2132228712339001574",
@@ -32,16 +118,15 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-13T22:57:37.488Z",
       "channels": [
         "github-actions",
         "email"
-      ],
-      "notifiedAt": "2026-12-13T22:57:37.488Z"
+      ]
     },
     {
       "version": "174149b930935950f14f6be9b171e6c22210cc408e8ddcfbb6b35486d05bfcb5",
       "id": "2132177882277662828",
-      "canonicalId": "2132177882277662828",
       "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
       "createdAt": "2026-12-13T18:16:35.000Z",
       "url": "https://x.com/thsottiaux/status/2132177882277662828",
@@ -61,11 +146,11 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-13T22:57:37.336Z",
       "channels": [
         "github-actions",
         "email"
-      ],
-      "notifiedAt": "2026-12-13T22:57:37.336Z"
+      ]
     },
     {
       "version": "df5a6854843b66e2aebc2bff30b90f8f84d5921959078ca9861c4769f92e514c",
@@ -513,90 +598,6 @@
         "github-actions",
         "email"
       ]
-    },
-    {
-      "version": "6b5790d016ebf63d0312e82650f7121dca62394f9536fe0b60d437633f237fe2",
-      "id": "2125853628250599730",
-      "text": "Banked reset is online",
-      "createdAt": "2026-11-26T07:26:16.000Z",
-      "url": "https://x.com/thsottiaux/status/2125853628250599730",
-      "media": [],
-      "detectedAt": "2026-11-26T11:55:39.209Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Banked reset is online",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Banked reset is online",
-            "note": "原文没有可确定的时间"
-          }
-        }
-      ],
-      "notifiedAt": "2026-11-26T11:55:39.212Z",
-      "channels": [
-        "github-actions",
-        "email"
-      ]
-    },
-    {
-      "version": "835ed93f0e9c918ba28d31e16f39e798c0f7c3238ee5db00edc64fc7486984c5",
-      "id": "2125784147889393806",
-      "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of your plan’s usage allowance. Comparing to last week, you will reach your limits 40% faster on GPT-6.2 Astra and 25% faster on Sol. You should still see these go further in usage compared to 6 Astra and 6.1 Sol. Other models weren’t affected, and we won’t charge you for the difference on past usage.\n\nAs a small token to apologize for the mistake, we’ll be adding one banked reset for everyone on Go, Plus, Pro, and Business.",
-      "createdAt": "2026-11-26T02:50:10.000Z",
-      "url": "https://x.com/thsottiaux/status/2125784147889393806",
-      "media": [],
-      "detectedAt": "2026-11-26T02:57:35.771Z",
-      "events": [
-        {
-          "type": "bank_credit",
-          "status": "announced",
-          "evidence": "As a small token to apologize for the mistake, we’ll be adding one banked reset for everyone on Go, Plus, Pro, and Business",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "As a small token to apologize for the mistake, we’ll be adding one banked reset for everyone on Go, Plus, Pro, and Business",
-            "note": "原文没有可确定的时间"
-          }
-        }
-      ],
-      "notifiedAt": "2026-11-26T02:57:35.775Z",
-      "channels": [
-        "github-actions",
-        "email"
-      ]
-    },
-    {
-      "version": "4992692a2d865c3ca16db2c7827b29ea0c482677e1b5ce6993a1628eb339e922",
-      "id": "2125299248782778588",
-      "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31. Have fun!",
-      "createdAt": "2026-11-24T18:43:21.000Z",
-      "url": "https://x.com/thsottiaux/status/2125299248782778588",
-      "media": [],
-      "detectedAt": "2026-11-25T01:59:21.213Z",
-      "events": [
-        {
-          "type": "bank_credit",
-          "status": "scheduled",
-          "evidence": "We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31",
-          "time": {
-            "kind": "date",
-            "start": "2026-12-31T08:00:00.000Z",
-            "end": "2027-01-01T08:00:00.000Z",
-            "evidence": "Dec 31",
-            "note": "按配置假设原文时区为 America/Los_Angeles"
-          }
-        }
-      ],
-      "notifiedAt": "2026-11-25T01:59:21.222Z",
-      "channels": [
-        "github-actions",
-        "email"
-      ]
     }
   ],
   "outbox": [],
@@ -966,14 +967,22 @@
     "2132237310758633485": "c6eb0094bc2454aeb61fe0f5d838355807d5c39710b97b4d476a0f06606a9c95",
     "2132238759802675613": "d1575c101972a4a0718077db5611cc05838352e20602452cde315b732c6875ef",
     "2132239810144477510": "2fcfddd6ba65b1598c79fbc8aaa49b27e824a4801a7b6798a7abd5a37cfcc1ad",
-    "2132242249937494486": "a78e63f914ffc50cd1e4d122c5b29d19275c80895c22765cb34d440ff13c282e"
+    "2132242249937494486": "a78e63f914ffc50cd1e4d122c5b29d19275c80895c22765cb34d440ff13c282e",
+    "2132270030339580035": "d10fd4d6fa14d1dae2fad4297a1f266e8fa5e444e02804e3576784fcc043005f",
+    "2132327938427425201": "f968e9cb245317038f307e208a66335a442295399b18a337a3bb3d88c1d29cae",
+    "2132328102026199477": "1028d3bd4d5e10b53f5e728902c5eb7efebfc56aca4871416cfde7d8de523631",
+    "2132338270067716576": "33c4b05812e0860742437941a53161ef89aa65ce68f9e49bfcce621e719aaf0e",
+    "2132339476580172101": "93fed491c4d635df9f4bfe438ea1d7e0094790af8b5e15832ac22e1b72a6315b",
+    "2132339597275463889": "0162e8c710817767abe9954349248f61c6623fee84894d6e979af16110cac6a9",
+    "2132375249044042232": "85f7af2c7f34152e09b68bb750286018e1be56cc566901f884090ce13fd7bd82",
+    "2132383076655477167": "bf5d0ff60c3d158c14af1fa6924ef239dd2690ee9bd4f43865cf91498ca0e719"
   },
   "latestObservedPost": {
-    "id": "2132242249937494486",
-    "canonicalId": "2132242249937494486",
-    "text": "@vxbe_dev Thanks!",
-    "createdAt": "2026-12-13T22:32:22.000Z",
-    "url": "https://x.com/thsottiaux/status/2132242249937494486",
+    "id": "2132383076655477167",
+    "canonicalId": "2132383076655477167",
+    "text": "@follistatindev @xQc @AnthropicAI @claudeai That was Thariq lol",
+    "createdAt": "2026-12-14T07:51:57.000Z",
+    "url": "https://x.com/thsottiaux/status/2132383076655477167",
     "media": []
   },
   "eventParserVersion": 5
