@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T10:29:12.339Z",
+  "updatedAt": "2026-12-15T07:53:34.879Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-14T10:29:12.097Z",
-    "lastSuccessAt": "2026-12-14T10:29:12.097Z",
-    "lastRunStatus": "checked-8-posts"
+    "lastCheckedAt": "2026-12-15T07:53:34.514Z",
+    "lastSuccessAt": "2026-12-15T07:53:34.514Z",
+    "lastRunStatus": "checked-20-posts"
   },
   "latestObservedPost": {
-    "id": "2132383076655477167",
-    "text": "@follistatindev @xQc @AnthropicAI @claudeai That was Thariq lol",
-    "url": "https://x.com/thsottiaux/status/2132383076655477167",
-    "postCreatedAt": "2026-12-14T07:51:57.000Z"
+    "id": "2132596901283504283",
+    "text": "@signulll Fixed today with chat &amp; work merging",
+    "url": "https://x.com/thsottiaux/status/2132596901283504283",
+    "postCreatedAt": "2026-12-14T22:01:37.000Z"
   },
   "latest": {
     "reset": {
@@ -69,6 +69,136 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "60cc33d0e5caf46d02b309852a87e6ee483a9ed11d8ddefdc615ce08d2b20ea1",
+      "id": "2132596901283504283",
+      "text": "@signulll Fixed today with chat &amp; work merging",
+      "url": "https://x.com/thsottiaux/status/2132596901283504283",
+      "postCreatedAt": "2026-12-14T22:01:37.000Z",
+      "detectedAt": "2026-12-15T07:53:34.514Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@signulll Fixed today with chat &amp; work merging",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@signulll Fixed today with chat &amp; work merging",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "20db4daea66b8ed790ac2f3d0ed593c2b791db605a8d1892fa4338660a103ec7",
+      "id": "2132579380165849579",
+      "text": "48 days later\n\nNarrator: It turns out, they indeed had locked in.",
+      "url": "https://x.com/thsottiaux/status/2132579380165849579",
+      "postCreatedAt": "2026-12-14T20:52:00.000Z",
+      "detectedAt": "2026-12-15T07:53:34.514Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "48 days later\n\nNarrator: It turns out, they indeed had locked in.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "48 days later\n\nNarrator: It turns out, they indeed had locked in.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "6ccb7c85875914b59fd0063c4641c4a451a9d32fcb310f47d280510e4c43685d",
+      "id": "2132542840286879982",
+      "text": "Livestream at 11am PST. Something fast.",
+      "url": "https://x.com/thsottiaux/status/2132542840286879982",
+      "postCreatedAt": "2026-12-14T18:26:48.000Z",
+      "detectedAt": "2026-12-15T07:53:34.514Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Livestream at 11am PST. Something fast.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Livestream at 11am PST. Something fast.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "61c283d5efdb0e0b98fed30c1cc0aef5644f42411b761feab2f6fba297cc2c0f",
+      "id": "2132540379354513494",
+      "text": "Rolling out to Pro today, and Plus and Business over the next few days.",
+      "url": "https://x.com/thsottiaux/status/2132540379354513494",
+      "postCreatedAt": "2026-12-14T18:17:01.000Z",
+      "detectedAt": "2026-12-15T07:53:34.513Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Rolling out to Pro today, and Plus and Business over the next few days.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Rolling out to Pro today, and Plus and Business over the next few days.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "68afec191aab45f34e846494e429fcdbe9585d399c33ef7222d50ccf5d88d9d8",
+      "id": "2132540349994438860",
+      "text": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is coming to chat!",
+      "url": "https://x.com/thsottiaux/status/2132540349994438860",
+      "postCreatedAt": "2026-12-14T18:16:54.000Z",
+      "detectedAt": "2026-12-15T07:53:34.512Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is coming to chat!",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is coming to chat!",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "0162e8c710817767abe9954349248f61c6623fee84894d6e979af16110cac6a9",
       "id": "2132339597275463889",
@@ -462,136 +592,6 @@
             "end": null,
             "evidence": "My dot just confirmed that the reset is done",
             "note": "使用公告发布时间；不代表账户实际到账时刻"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "0a1552a748991498534f6749abf189d7abcf26c34faf86d40cf64b31443bca95",
-      "id": "2128180097371021400",
-      "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).",
-      "url": "https://x.com/thsottiaux/status/2128180097371021400",
-      "postCreatedAt": "2026-12-02T17:30:49.000Z",
-      "detectedAt": "2026-12-02T21:57:59.887Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "805bd3a30b50edf9294842aa36d51d6ac09556b89e8e0e72a4a74046d70d79f0",
-      "id": "2127987172976529572",
-      "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
-      "url": "https://x.com/thsottiaux/status/2127987172976529572",
-      "postCreatedAt": "2026-12-02T04:44:12.000Z",
-      "detectedAt": "2026-12-02T21:57:59.887Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Tomorrow, we reset again",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Tomorrow, we reset again",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "56365264db063de76c316b2656856cb2a92341f9f60c0125b384f15a1bddc63e",
-      "id": "2127649979397525698",
-      "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
-      "url": "https://x.com/thsottiaux/status/2127649979397525698",
-      "postCreatedAt": "2026-12-01T06:24:19.000Z",
-      "detectedAt": "2026-12-02T00:32:54.132Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
-      "id": "2127647342405054646",
-      "text": "Global reset tomorrow around 4pm PST. We're so back",
-      "url": "https://x.com/thsottiaux/status/2127647342405054646",
-      "postCreatedAt": "2026-12-01T06:13:50.000Z",
-      "detectedAt": "2026-12-02T00:32:54.131Z",
-      "events": [
-        {
-          "type": "reset",
-          "status": "announced",
-          "evidence": "Global reset tomorrow around 4pm PST",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Global reset tomorrow around 4pm PST",
-            "note": "同一事件包含多个时间，需要核对原文"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "3786ae5c794d75988cc73604a92f98c57d6e3e3c1675bd101664466e7c1249ff",
-      "id": "2127630384460668973",
-      "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally.",
-      "url": "https://x.com/thsottiaux/status/2127630384460668973",
-      "postCreatedAt": "2026-12-01T05:06:27.000Z",
-      "detectedAt": "2026-12-01T05:53:14.315Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally.",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally.",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
           }
         }
       ],
