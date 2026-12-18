@@ -3,12 +3,41 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2133642033437065443",
-  "lastCheckedAt": "2026-12-17T23:09:46.040Z",
-  "lastSuccessAt": "2026-12-17T23:09:46.040Z",
-  "lastRunStatus": "failed-1",
-  "postsScanned": 405,
+  "sinceId": "2133735828254077216",
+  "lastCheckedAt": "2026-12-18T08:19:15.922Z",
+  "lastSuccessAt": "2026-12-18T08:19:15.922Z",
+  "lastRunStatus": "checked-1-posts",
+  "postsScanned": 406,
   "matches": [
+    {
+      "version": "2122248eb8f56d25878ef1619738b3540aee7d72e5195cc45d4516976569aa51",
+      "id": "2133735828254077216",
+      "canonicalId": "2133735828254077216",
+      "text": "So many tokens, such little time",
+      "createdAt": "2026-12-18T01:27:19.000Z",
+      "url": "https://x.com/thsottiaux/status/2133735828254077216",
+      "media": [],
+      "detectedAt": "2026-12-18T08:19:15.922Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "So many tokens, such little time",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "So many tokens, such little time",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions",
+        "email"
+      ],
+      "notifiedAt": "2026-12-18T08:19:15.925Z"
+    },
     {
       "version": "60cc33d0e5caf46d02b309852a87e6ee483a9ed11d8ddefdc615ce08d2b20ea1",
       "id": "2132596901283504283",
@@ -567,34 +596,6 @@
         "github-actions",
         "email"
       ]
-    },
-    {
-      "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
-      "id": "2128395632465576043",
-      "text": "My dot just confirmed that the reset is done",
-      "createdAt": "2026-12-03T07:47:17.000Z",
-      "url": "https://x.com/thsottiaux/status/2128395632465576043",
-      "media": [],
-      "detectedAt": "2026-12-03T21:21:26.478Z",
-      "events": [
-        {
-          "type": "reset",
-          "status": "completed",
-          "evidence": "My dot just confirmed that the reset is done",
-          "time": {
-            "kind": "observed",
-            "start": "2026-12-03T07:47:17.000Z",
-            "end": null,
-            "evidence": "My dot just confirmed that the reset is done",
-            "note": "使用公告发布时间；不代表账户实际到账时刻"
-          }
-        }
-      ],
-      "notifiedAt": "2026-12-03T21:21:26.484Z",
-      "channels": [
-        "github-actions",
-        "email"
-      ]
     }
   ],
   "outbox": [],
@@ -1003,14 +1004,15 @@
     "2133468075425227139": "45d9de6431b1d54ddc44dc1f5f4d167fb2c002f51a5fa70f44b44ceadd436027",
     "2133468245072163001": "c1ca6d22adc2c9098903719a31bbe50e1e47360f471dfbad9156d327fefc47fc",
     "2133473420990136781": "334c365505385f4406e49e3e2c5f842ea93488e2ae9b9f7fb0d010db4056840c",
-    "2133642033437065443": "bf5d9f6999f547ada66b3e5cb4196f627a769acee71c6878bacd6a9727b7ef92"
+    "2133642033437065443": "bf5d9f6999f547ada66b3e5cb4196f627a769acee71c6878bacd6a9727b7ef92",
+    "2133735828254077216": "2122248eb8f56d25878ef1619738b3540aee7d72e5195cc45d4516976569aa51"
   },
   "latestObservedPost": {
-    "id": "2133642033437065443",
-    "canonicalId": "2133642033437065443",
-    "text": "Send this to your admin",
-    "createdAt": "2026-12-17T19:14:36.000Z",
-    "url": "https://x.com/thsottiaux/status/2133642033437065443",
+    "id": "2133735828254077216",
+    "canonicalId": "2133735828254077216",
+    "text": "So many tokens, such little time",
+    "createdAt": "2026-12-18T01:27:19.000Z",
+    "url": "https://x.com/thsottiaux/status/2133735828254077216",
     "media": []
   },
   "eventParserVersion": 5

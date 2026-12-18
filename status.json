@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T02:14:19.468Z",
+  "updatedAt": "2026-12-18T08:19:16.168Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-17T23:09:46.040Z",
-    "lastSuccessAt": "2026-12-17T23:09:46.040Z",
-    "lastRunStatus": "failed-1"
+    "lastCheckedAt": "2026-12-18T08:19:15.922Z",
+    "lastSuccessAt": "2026-12-18T08:19:15.922Z",
+    "lastRunStatus": "checked-1-posts"
   },
   "latestObservedPost": {
-    "id": "2133642033437065443",
-    "text": "Send this to your admin",
-    "url": "https://x.com/thsottiaux/status/2133642033437065443",
-    "postCreatedAt": "2026-12-17T19:14:36.000Z"
+    "id": "2133735828254077216",
+    "text": "So many tokens, such little time",
+    "url": "https://x.com/thsottiaux/status/2133735828254077216",
+    "postCreatedAt": "2026-12-18T01:27:19.000Z"
   },
   "latest": {
     "reset": {
@@ -69,6 +69,32 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "2122248eb8f56d25878ef1619738b3540aee7d72e5195cc45d4516976569aa51",
+      "id": "2133735828254077216",
+      "text": "So many tokens, such little time",
+      "url": "https://x.com/thsottiaux/status/2133735828254077216",
+      "postCreatedAt": "2026-12-18T01:27:19.000Z",
+      "detectedAt": "2026-12-18T08:19:15.922Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "So many tokens, such little time",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "So many tokens, such little time",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "60cc33d0e5caf46d02b309852a87e6ee483a9ed11d8ddefdc615ce08d2b20ea1",
       "id": "2132596901283504283",
@@ -566,32 +592,6 @@
             "end": null,
             "evidence": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also incredibly affordable on task / cost basis. I cannot wait for you all to try it.\n\nAnd with 3X usage in the paid plans compared to previous Astra models so that you can use this all day.\n\nhttps://t.co/Zk7BcaFXMw",
             "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
-      "id": "2128395632465576043",
-      "text": "My dot just confirmed that the reset is done",
-      "url": "https://x.com/thsottiaux/status/2128395632465576043",
-      "postCreatedAt": "2026-12-03T07:47:17.000Z",
-      "detectedAt": "2026-12-03T21:21:26.478Z",
-      "events": [
-        {
-          "type": "reset",
-          "status": "completed",
-          "evidence": "My dot just confirmed that the reset is done",
-          "time": {
-            "kind": "observed",
-            "start": "2026-12-03T07:47:17.000Z",
-            "end": null,
-            "evidence": "My dot just confirmed that the reset is done",
-            "note": "使用公告发布时间；不代表账户实际到账时刻"
           }
         }
       ],
