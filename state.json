@@ -3,12 +3,41 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2133735828254077216",
-  "lastCheckedAt": "2026-12-18T08:19:15.922Z",
-  "lastSuccessAt": "2026-12-18T08:19:15.922Z",
-  "lastRunStatus": "failed-1",
-  "postsScanned": 406,
+  "sinceId": "2134010976093561292",
+  "lastCheckedAt": "2026-12-18T19:42:50.518Z",
+  "lastSuccessAt": "2026-12-18T19:42:50.518Z",
+  "lastRunStatus": "checked-4-posts",
+  "postsScanned": 410,
   "matches": [
+    {
+      "version": "60da76f90edabc0a7bdb28a4ad1acd53c98e339b12f007f1f857d75c292f6517",
+      "id": "2134009075126161575",
+      "canonicalId": "2134009075126161575",
+      "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+      "createdAt": "2026-12-18T19:33:06.000Z",
+      "url": "https://x.com/thsottiaux/status/2134009075126161575",
+      "media": [],
+      "detectedAt": "2026-12-18T19:42:50.517Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions",
+        "email"
+      ],
+      "notifiedAt": "2026-12-18T19:42:50.522Z"
+    },
     {
       "version": "2122248eb8f56d25878ef1619738b3540aee7d72e5195cc45d4516976569aa51",
       "id": "2133735828254077216",
@@ -567,34 +596,6 @@
         "github-actions",
         "email"
       ]
-    },
-    {
-      "version": "cf8029f0a6cb843994e0fdcde51de3d54a7286bae768141d376c5bfad214819c",
-      "id": "2131467464085262744",
-      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also incredibly affordable on task / cost basis. I cannot wait for you all to try it.\n\nAnd with 3X usage in the paid plans compared to previous Astra models so that you can use this all day.\n\nhttps://t.co/Zk7BcaFXMw",
-      "createdAt": "2026-12-11T19:13:38.000Z",
-      "url": "https://x.com/thsottiaux/status/2131467464085262744",
-      "media": [],
-      "detectedAt": "2026-12-12T03:01:38.082Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also incredibly affordable on task / cost basis. I cannot wait for you all to try it.\n\nAnd with 3X usage in the paid plans compared to previous Astra models so that you can use this all day.\n\nhttps://t.co/Zk7BcaFXMw",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also incredibly affordable on task / cost basis. I cannot wait for you all to try it.\n\nAnd with 3X usage in the paid plans compared to previous Astra models so that you can use this all day.\n\nhttps://t.co/Zk7BcaFXMw",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "notifiedAt": "2026-12-12T03:01:38.126Z",
-      "channels": [
-        "github-actions",
-        "email"
-      ]
     }
   ],
   "outbox": [],
@@ -1004,14 +1005,18 @@
     "2133468245072163001": "c1ca6d22adc2c9098903719a31bbe50e1e47360f471dfbad9156d327fefc47fc",
     "2133473420990136781": "334c365505385f4406e49e3e2c5f842ea93488e2ae9b9f7fb0d010db4056840c",
     "2133642033437065443": "bf5d9f6999f547ada66b3e5cb4196f627a769acee71c6878bacd6a9727b7ef92",
-    "2133735828254077216": "2122248eb8f56d25878ef1619738b3540aee7d72e5195cc45d4516976569aa51"
+    "2133735828254077216": "2122248eb8f56d25878ef1619738b3540aee7d72e5195cc45d4516976569aa51",
+    "2134008577266188647": "23416aaa4655738d9f0da7d1373623f3dd4ff91e830df43e9c8f8cec7b6985d5",
+    "2134009075126161575": "60da76f90edabc0a7bdb28a4ad1acd53c98e339b12f007f1f857d75c292f6517",
+    "2134009320413020164": "3ba30f17bbf10dc5bf01cdd0d97888f36d35a4f9e258e5140792d9d0802c958f",
+    "2134010976093561292": "44987700a299571d888fa806913b4ce44fc1d787d9be36fd158f884d4c3b6b54"
   },
   "latestObservedPost": {
-    "id": "2133735828254077216",
-    "canonicalId": "2133735828254077216",
-    "text": "So many tokens, such little time",
-    "createdAt": "2026-12-18T01:27:19.000Z",
-    "url": "https://x.com/thsottiaux/status/2133735828254077216",
+    "id": "2134010976093561292",
+    "canonicalId": "2134010976093561292",
+    "text": "@Xentrilo Welcome",
+    "createdAt": "2026-12-18T19:40:39.000Z",
+    "url": "https://x.com/thsottiaux/status/2134010976093561292",
     "media": []
   },
   "eventParserVersion": 5

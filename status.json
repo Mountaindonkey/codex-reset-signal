@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T15:07:20.546Z",
+  "updatedAt": "2026-12-18T19:42:50.732Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-18T08:19:15.922Z",
-    "lastSuccessAt": "2026-12-18T08:19:15.922Z",
-    "lastRunStatus": "failed-1"
+    "lastCheckedAt": "2026-12-18T19:42:50.518Z",
+    "lastSuccessAt": "2026-12-18T19:42:50.518Z",
+    "lastRunStatus": "checked-4-posts"
   },
   "latestObservedPost": {
-    "id": "2133735828254077216",
-    "text": "So many tokens, such little time",
-    "url": "https://x.com/thsottiaux/status/2133735828254077216",
-    "postCreatedAt": "2026-12-18T01:27:19.000Z"
+    "id": "2134010976093561292",
+    "text": "@Xentrilo Welcome",
+    "url": "https://x.com/thsottiaux/status/2134010976093561292",
+    "postCreatedAt": "2026-12-18T19:40:39.000Z"
   },
   "latest": {
     "reset": {
@@ -69,6 +69,32 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "60da76f90edabc0a7bdb28a4ad1acd53c98e339b12f007f1f857d75c292f6517",
+      "id": "2134009075126161575",
+      "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+      "url": "https://x.com/thsottiaux/status/2134009075126161575",
+      "postCreatedAt": "2026-12-18T19:33:06.000Z",
+      "detectedAt": "2026-12-18T19:42:50.517Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "2122248eb8f56d25878ef1619738b3540aee7d72e5195cc45d4516976569aa51",
       "id": "2133735828254077216",
@@ -565,32 +591,6 @@
             "start": null,
             "end": null,
             "evidence": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, where GPT-6.3 Astra will go further, explore more and potentially work for days on your hardest tasks.",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "cf8029f0a6cb843994e0fdcde51de3d54a7286bae768141d376c5bfad214819c",
-      "id": "2131467464085262744",
-      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also incredibly affordable on task / cost basis. I cannot wait for you all to try it.\n\nAnd with 3X usage in the paid plans compared to previous Astra models so that you can use this all day.\n\nhttps://t.co/Zk7BcaFXMw",
-      "url": "https://x.com/thsottiaux/status/2131467464085262744",
-      "postCreatedAt": "2026-12-11T19:13:38.000Z",
-      "detectedAt": "2026-12-12T03:01:38.082Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also incredibly affordable on task / cost basis. I cannot wait for you all to try it.\n\nAnd with 3X usage in the paid plans compared to previous Astra models so that you can use this all day.\n\nhttps://t.co/Zk7BcaFXMw",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also incredibly affordable on task / cost basis. I cannot wait for you all to try it.\n\nAnd with 3X usage in the paid plans compared to previous Astra models so that you can use this all day.\n\nhttps://t.co/Zk7BcaFXMw",
             "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
           }
         }
