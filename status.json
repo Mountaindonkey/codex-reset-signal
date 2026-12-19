@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T20:36:22.543Z",
+  "updatedAt": "2026-12-19T23:27:56.523Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-19T20:36:22.500Z",
-    "lastSuccessAt": "2026-12-19T20:36:22.500Z",
-    "lastRunStatus": "checked-1-posts"
+    "lastCheckedAt": "2026-12-19T23:27:56.318Z",
+    "lastSuccessAt": "2026-12-19T23:27:56.318Z",
+    "lastRunStatus": "checked-3-posts"
   },
   "latestObservedPost": {
-    "id": "2134354170841055365",
-    "text": "@AdamHoltererer Didn't expect it to be #1",
-    "url": "https://x.com/thsottiaux/status/2134354170841055365",
-    "postCreatedAt": "2026-12-19T18:24:23.000Z"
+    "id": "2134413765903069224",
+    "text": "Back to 100%. What will you do this weekend?",
+    "url": "https://x.com/thsottiaux/status/2134413765903069224",
+    "postCreatedAt": "2026-12-19T22:21:11.000Z"
   },
   "latest": {
     "reset": {
@@ -69,6 +69,32 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "49ced4523a0aeb4cab58e822c78596f308bc974e60275d607e6339d6ee80ab61",
+      "id": "2134413765903069224",
+      "text": "Back to 100%. What will you do this weekend?",
+      "url": "https://x.com/thsottiaux/status/2134413765903069224",
+      "postCreatedAt": "2026-12-19T22:21:11.000Z",
+      "detectedAt": "2026-12-19T23:27:56.318Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Back to 100%. What will you do this weekend?",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Back to 100%. What will you do this weekend?",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
       "id": "2134162240869916889",
@@ -566,32 +592,6 @@
             "start": "2026-12-12T04:00:00.000Z",
             "end": null,
             "evidence": "8pm PST"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "638159076019c3627be564cb5169ce7ab4401606823d77a04b925fb45cd3ac3a",
-      "id": "2131491903376175315",
-      "text": "When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one of the most fun launches to work on in a while.\n\nEveryone internally also got quite distracted making games.",
-      "url": "https://x.com/thsottiaux/status/2131491903376175315",
-      "postCreatedAt": "2026-12-11T20:50:45.000Z",
-      "detectedAt": "2026-12-12T03:01:38.083Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one of the most fun launches to work on in a while.\n\nEveryone internally also got quite distracted making games.",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one of the most fun launches to work on in a while.\n\nEveryone internally also got quite distracted making games.",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
           }
         }
       ],
