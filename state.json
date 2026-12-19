@@ -3,12 +3,41 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2134015428137558171",
-  "lastCheckedAt": "2026-12-19T02:00:04.138Z",
-  "lastSuccessAt": "2026-12-19T02:00:04.138Z",
-  "lastRunStatus": "checked-0-posts",
-  "postsScanned": 412,
+  "sinceId": "2134177924639232227",
+  "lastCheckedAt": "2026-12-19T07:37:34.460Z",
+  "lastSuccessAt": "2026-12-19T07:37:34.460Z",
+  "lastRunStatus": "checked-5-posts",
+  "postsScanned": 417,
   "matches": [
+    {
+      "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
+      "id": "2134162240869916889",
+      "canonicalId": "2134162240869916889",
+      "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+      "createdAt": "2026-12-19T05:41:43.000Z",
+      "url": "https://x.com/thsottiaux/status/2134162240869916889",
+      "media": [],
+      "detectedAt": "2026-12-19T07:37:34.459Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Reset landing tomorrow by 4pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Reset landing tomorrow by 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions",
+        "email"
+      ],
+      "notifiedAt": "2026-12-19T07:37:34.463Z"
+    },
     {
       "version": "60da76f90edabc0a7bdb28a4ad1acd53c98e339b12f007f1f857d75c292f6517",
       "id": "2134009075126161575",
@@ -567,34 +596,6 @@
         "github-actions",
         "email"
       ]
-    },
-    {
-      "version": "2b3ea1de2f50c5d96e1713a9bf6ac7d4d1cb92fd98f7cd7c95135333e2127564",
-      "id": "2131473806346813510",
-      "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, where GPT-6.3 Astra will go further, explore more and potentially work for days on your hardest tasks.",
-      "createdAt": "2026-12-11T19:38:50.000Z",
-      "url": "https://x.com/thsottiaux/status/2131473806346813510",
-      "media": [],
-      "detectedAt": "2026-12-12T03:01:38.083Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, where GPT-6.3 Astra will go further, explore more and potentially work for days on your hardest tasks.",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, where GPT-6.3 Astra will go further, explore more and potentially work for days on your hardest tasks.",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "notifiedAt": "2026-12-12T03:01:38.229Z",
-      "channels": [
-        "github-actions",
-        "email"
-      ]
     }
   ],
   "outbox": [],
@@ -1010,14 +1011,19 @@
     "2134009320413020164": "3ba30f17bbf10dc5bf01cdd0d97888f36d35a4f9e258e5140792d9d0802c958f",
     "2134010976093561292": "44987700a299571d888fa806913b4ce44fc1d787d9be36fd158f884d4c3b6b54",
     "2134014569794417020": "f3ae366474d66b800c36cdb63315fd68b4c80a5b24c3d819993f89351c7320ff",
-    "2134015428137558171": "d1ce382edca1419319cff6bbd524247c0da23f4c79e85cb4701bab25bacbb488"
+    "2134015428137558171": "d1ce382edca1419319cff6bbd524247c0da23f4c79e85cb4701bab25bacbb488",
+    "2134161957360218387": "a873c85b7841d20191c57473b0e8ce26bd8a82831ccceaac165d9292650c0aa6",
+    "2134162240869916889": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
+    "2134177160902721911": "fba938a54d8738ff31b9a8456582a91595e46f9d50844de161b4256d2e324b85",
+    "2134177788513161531": "3c0ca42c586fc5f2c02b7559e377674f2600545617d4c82b24d688b5190511c4",
+    "2134177924639232227": "fcf5fbc20388766649cc719652d045cf9a0bf41e1c7d727664dad921d23146f4"
   },
   "latestObservedPost": {
-    "id": "2134015428137558171",
-    "canonicalId": "2134015428137558171",
-    "text": "@AdamHoltererer Persistent is persistent. Mild shock.",
-    "createdAt": "2026-12-18T19:58:20.000Z",
-    "url": "https://x.com/thsottiaux/status/2134015428137558171",
+    "id": "2134177924639232227",
+    "canonicalId": "2134177924639232227",
+    "text": "@_samirism Fav update",
+    "createdAt": "2026-12-19T06:44:02.000Z",
+    "url": "https://x.com/thsottiaux/status/2134177924639232227",
     "media": []
   },
   "eventParserVersion": 5
