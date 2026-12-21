@@ -3,12 +3,41 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2134458442261926340",
-  "lastCheckedAt": "2026-12-21T06:25:45.933Z",
-  "lastSuccessAt": "2026-12-21T06:25:45.933Z",
-  "lastRunStatus": "checked-0-posts",
-  "postsScanned": 425,
+  "sinceId": "2134922280706945312",
+  "lastCheckedAt": "2026-12-21T15:55:45.162Z",
+  "lastSuccessAt": "2026-12-21T15:55:45.162Z",
+  "lastRunStatus": "checked-2-posts",
+  "postsScanned": 427,
   "matches": [
+    {
+      "version": "784e05548d1d4d753119ca327095f3453231e39deb7c8fd003b45812ec753c4b",
+      "id": "2134916389551132815",
+      "canonicalId": "2134916389551132815",
+      "text": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..",
+      "createdAt": "2026-12-21T07:38:26.000Z",
+      "url": "https://x.com/thsottiaux/status/2134916389551132815",
+      "media": [],
+      "detectedAt": "2026-12-21T15:55:45.160Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions",
+        "email"
+      ],
+      "notifiedAt": "2026-12-21T15:55:45.168Z"
+    },
     {
       "version": "49ced4523a0aeb4cab58e822c78596f308bc974e60275d607e6339d6ee80ab61",
       "id": "2134413765903069224",
@@ -548,53 +577,6 @@
         "github-actions",
         "email"
       ]
-    },
-    {
-      "version": "daa96528cf68c40a3a04a44668404b7132c3c71b6ff31cdc3e6fe4519d7e8185",
-      "id": "2131494304573215049",
-      "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
-      "createdAt": "2026-12-11T21:00:18.000Z",
-      "url": "https://x.com/thsottiaux/status/2131494304573215049",
-      "media": [
-        {
-          "mediaKey": "2131493575963914240",
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131493575963914240/vid/avc1/1080x1350/NkBbiS6jXaKNL3E6.mp4?tag=29",
-          "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2131493575963914240/img/gDs3hrRU27I-P7-Z.jpg",
-          "altText": null
-        }
-      ],
-      "detectedAt": "2026-12-12T03:01:38.119Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        },
-        {
-          "type": "reset",
-          "status": "scheduled",
-          "evidence": "Reset lands by 8pm PST",
-          "time": {
-            "kind": "exact",
-            "start": "2026-12-12T04:00:00.000Z",
-            "end": null,
-            "evidence": "8pm PST"
-          }
-        }
-      ],
-      "notifiedAt": "2026-12-12T03:01:38.346Z",
-      "channels": [
-        "github-actions",
-        "email"
-      ]
     }
   ],
   "outbox": [],
@@ -1023,14 +1005,16 @@
     "2134450547923259663": "3e0884cf6bb9b5abf3fd79f3b7a17c595837cc04cd92a949db2d4abba2232e68",
     "2134450744753549321": "0bee28021dcd32e3f708624494ac1d71c9501f02a01143214e25e2917536829a",
     "2134451829195063562": "04553165f3fd0509ce93c3a2e45b2e38887b727ad79d55895153fef9d8928eb3",
-    "2134458442261926340": "a9dad3e08f55ff1445f27d87a1e463432a12e9264e33aadb21cdfae300c3f821"
+    "2134458442261926340": "a9dad3e08f55ff1445f27d87a1e463432a12e9264e33aadb21cdfae300c3f821",
+    "2134916389551132815": "784e05548d1d4d753119ca327095f3453231e39deb7c8fd003b45812ec753c4b",
+    "2134922280706945312": "e8dea19735ad659104d0d03f1d42e19f4c853bdce5e8d3ac3cf5f6bde465f4f8"
   },
   "latestObservedPost": {
-    "id": "2134458442261926340",
-    "canonicalId": "2134458442261926340",
-    "text": "@chrisalbon 🤐",
-    "createdAt": "2026-12-20T01:18:43.000Z",
-    "url": "https://x.com/thsottiaux/status/2134458442261926340",
+    "id": "2134922280706945312",
+    "canonicalId": "2134922280706945312",
+    "text": "@Justrandomsfuff No. But we did become really really good at infrastructure and optimization our compute fleet. Model reasoning efforts or capabilities are not changed post-launch.",
+    "createdAt": "2026-12-21T08:01:51.000Z",
+    "url": "https://x.com/thsottiaux/status/2134922280706945312",
     "media": []
   },
   "eventParserVersion": 5
