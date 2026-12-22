@@ -6,13 +6,12 @@
   "sinceId": "2135116346262430156",
   "lastCheckedAt": "2026-12-21T22:48:26.062Z",
   "lastSuccessAt": "2026-12-21T22:48:26.062Z",
-  "lastRunStatus": "checked-3-posts",
+  "lastRunStatus": "failed-1",
   "postsScanned": 430,
   "matches": [
     {
       "version": "2d40a358b59dbddd0b84c5c001a0598bb08ff767ef4c1b3494d30a37dc5c86db",
       "id": "2135089206490013913",
-      "canonicalId": "2135089206490013913",
       "text": "Codex app was Feb 2 this year?! @ajambrosino",
       "createdAt": "2026-12-21T19:05:09.000Z",
       "url": "https://x.com/thsottiaux/status/2135089206490013913",
@@ -32,11 +31,11 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-21T22:48:26.066Z",
       "channels": [
         "github-actions",
         "email"
-      ],
-      "notifiedAt": "2026-12-21T22:48:26.066Z"
+      ]
     },
     {
       "version": "784e05548d1d4d753119ca327095f3453231e39deb7c8fd003b45812ec753c4b",
