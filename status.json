@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T16:30:58.387Z",
+  "updatedAt": "2026-12-23T21:28:34.120Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-23T09:08:24.021Z",
-    "lastSuccessAt": "2026-12-23T09:08:24.021Z",
-    "lastRunStatus": "failed-1"
+    "lastCheckedAt": "2026-12-23T21:28:34.116Z",
+    "lastSuccessAt": "2026-12-23T21:28:34.116Z",
+    "lastRunStatus": "checked-3-posts"
   },
   "latestObservedPost": {
-    "id": "2135615064686363040",
-    "text": "@lucas_builds https://t.co/0EnggJ1HZH",
-    "url": "https://x.com/thsottiaux/status/2135615064686363040",
-    "postCreatedAt": "2026-12-23T05:54:43.000Z"
+    "id": "2135837162646167813",
+    "text": "Code can do it all in the hands of a skilled operator",
+    "url": "https://x.com/thsottiaux/status/2135837162646167813",
+    "postCreatedAt": "2026-12-23T20:37:16.000Z"
   },
   "latest": {
     "reset": {
