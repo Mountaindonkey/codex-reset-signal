@@ -3,12 +3,70 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2135837162646167813",
-  "lastCheckedAt": "2026-12-23T21:28:34.116Z",
-  "lastSuccessAt": "2026-12-23T21:28:34.116Z",
-  "lastRunStatus": "failed-1",
-  "postsScanned": 452,
+  "sinceId": "2135894450614550969",
+  "lastCheckedAt": "2026-12-24T07:53:15.111Z",
+  "lastSuccessAt": "2026-12-24T07:53:15.111Z",
+  "lastRunStatus": "checked-4-posts",
+  "postsScanned": 456,
   "matches": [
+    {
+      "version": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
+      "id": "2135894450614550969",
+      "canonicalId": "2135894450614550969",
+      "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+      "createdAt": "2026-12-24T00:24:54.000Z",
+      "url": "https://x.com/thsottiaux/status/2135894450614550969",
+      "media": [],
+      "detectedAt": "2026-12-24T07:53:15.111Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "or just for fun (generating one for my reset button right now)",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "or just for fun (generating one for my reset button right now)",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions",
+        "email"
+      ],
+      "notifiedAt": "2026-12-24T07:53:15.270Z"
+    },
+    {
+      "version": "e27f47f2a6307430d2f50e8ac12b9bc78257890191823486afba74fc8428f974",
+      "id": "2135870320909381660",
+      "canonicalId": "2135870320909381660",
+      "text": "@hydralabsai Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.",
+      "createdAt": "2026-12-23T22:49:01.000Z",
+      "url": "https://x.com/thsottiaux/status/2135870320909381660",
+      "media": [],
+      "detectedAt": "2026-12-24T07:53:15.108Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@hydralabsai Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@hydralabsai Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions",
+        "email"
+      ],
+      "notifiedAt": "2026-12-24T07:53:15.115Z"
+    },
     {
       "version": "2d40a358b59dbddd0b84c5c001a0598bb08ff767ef4c1b3494d30a37dc5c86db",
       "id": "2135089206490013913",
@@ -512,70 +570,6 @@
         "github-actions",
         "email"
       ]
-    },
-    {
-      "version": "6b31256156d65e4b2c5bea17587fe494daf2b2a92bb118f0957ac4d63132a5be",
-      "id": "2131634402371518654",
-      "text": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished\".",
-      "createdAt": "2026-12-12T06:17:00.000Z",
-      "url": "https://x.com/thsottiaux/status/2131634402371518654",
-      "media": [],
-      "detectedAt": "2026-12-12T17:57:41.934Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished\".",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished\".",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "notifiedAt": "2026-12-12T17:57:42.068Z",
-      "channels": [
-        "github-actions",
-        "email"
-      ]
-    },
-    {
-      "version": "0a6e9f1553f7f36eb205b87d52fac9eb253b8cea2404254e48b9de6ce7d7c28c",
-      "id": "2131602423676641488",
-      "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq",
-      "createdAt": "2026-12-12T04:09:55.000Z",
-      "url": "https://x.com/thsottiaux/status/2131602423676641488",
-      "media": [
-        {
-          "mediaKey": "2131602312133251072",
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131602312133251072/vid/avc1/1920x1080/sUVl0M6YWMsZoZP5.mp4?tag=29",
-          "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2131602312133251072/img/emB2vOt5EBqcwRtz.jpg",
-          "altText": null
-        }
-      ],
-      "detectedAt": "2026-12-12T17:57:41.932Z",
-      "events": [
-        {
-          "type": "reset",
-          "status": "completed",
-          "evidence": "Reset landed",
-          "time": {
-            "kind": "observed",
-            "start": "2026-12-12T04:09:55.000Z",
-            "end": null,
-            "evidence": "Reset landed",
-            "note": "使用公告发布时间；不代表账户实际到账时刻"
-          }
-        }
-      ],
-      "notifiedAt": "2026-12-12T17:57:41.941Z",
-      "channels": [
-        "github-actions",
-        "email"
-      ]
     }
   ],
   "outbox": [],
@@ -1031,14 +1025,18 @@
     "2135615064686363040": "ce22140d54689442bc071c5b7cf93d14c150e354821edf8804349c427260391f",
     "2135830820015546575": "12a063b86a1af06cee7dafefefcf451d8e63248b1712f771780ce3670b9581ba",
     "2135836404206977379": "78e868040b37089f1bfabe04a2a8e52c4341cdcb1c469023a6c37668425e0054",
-    "2135837162646167813": "2384ac54d6a54a75924cf4b7f3faa206ff531667d16192eb7ce6b378154e688d"
+    "2135837162646167813": "2384ac54d6a54a75924cf4b7f3faa206ff531667d16192eb7ce6b378154e688d",
+    "2135870320909381660": "e27f47f2a6307430d2f50e8ac12b9bc78257890191823486afba74fc8428f974",
+    "2135873593020199358": "1b5f3bfb9d523ae0c4441d2d9e968c65f128c3ea3dc5ef2d19fd667e69cd818f",
+    "2135885764068323510": "c8d1410001357ab43bb61dea5ed8c441506d3880d54a02bec4b819eb3dd1588d",
+    "2135894450614550969": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5"
   },
   "latestObservedPost": {
-    "id": "2135837162646167813",
-    "canonicalId": "2135837162646167813",
-    "text": "Code can do it all in the hands of a skilled operator",
-    "createdAt": "2026-12-23T20:37:16.000Z",
-    "url": "https://x.com/thsottiaux/status/2135837162646167813",
+    "id": "2135894450614550969",
+    "canonicalId": "2135894450614550969",
+    "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+    "createdAt": "2026-12-24T00:24:54.000Z",
+    "url": "https://x.com/thsottiaux/status/2135894450614550969",
     "media": []
   },
   "eventParserVersion": 5
