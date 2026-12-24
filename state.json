@@ -4,15 +4,14 @@
   "keyword": "reset",
   "userId": "1953337039510003712",
   "sinceId": "2135894450614550969",
-  "lastCheckedAt": "2026-12-24T07:53:15.111Z",
-  "lastSuccessAt": "2026-12-24T07:53:15.111Z",
-  "lastRunStatus": "checked-4-posts",
+  "lastCheckedAt": "2026-12-24T15:09:47.790Z",
+  "lastSuccessAt": "2026-12-24T15:09:47.790Z",
+  "lastRunStatus": "checked-0-posts",
   "postsScanned": 456,
   "matches": [
     {
       "version": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
       "id": "2135894450614550969",
-      "canonicalId": "2135894450614550969",
       "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
       "createdAt": "2026-12-24T00:24:54.000Z",
       "url": "https://x.com/thsottiaux/status/2135894450614550969",
@@ -32,16 +31,15 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-24T07:53:15.270Z",
       "channels": [
         "github-actions",
         "email"
-      ],
-      "notifiedAt": "2026-12-24T07:53:15.270Z"
+      ]
     },
     {
       "version": "e27f47f2a6307430d2f50e8ac12b9bc78257890191823486afba74fc8428f974",
       "id": "2135870320909381660",
-      "canonicalId": "2135870320909381660",
       "text": "@hydralabsai Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.",
       "createdAt": "2026-12-23T22:49:01.000Z",
       "url": "https://x.com/thsottiaux/status/2135870320909381660",
@@ -61,11 +59,11 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-24T07:53:15.115Z",
       "channels": [
         "github-actions",
         "email"
-      ],
-      "notifiedAt": "2026-12-24T07:53:15.115Z"
+      ]
     },
     {
       "version": "2d40a358b59dbddd0b84c5c001a0598bb08ff767ef4c1b3494d30a37dc5c86db",
