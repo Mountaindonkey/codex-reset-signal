@@ -1,39 +1,38 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T14:35:19.027Z",
+  "updatedAt": "2026-12-25T20:04:31.007Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-25T14:35:19.022Z",
-    "lastSuccessAt": "2026-12-25T14:35:19.022Z",
-    "lastRunStatus": "checked-0-posts"
+    "lastCheckedAt": "2026-12-25T20:04:30.724Z",
+    "lastSuccessAt": "2026-12-25T20:04:30.724Z",
+    "lastRunStatus": "checked-3-posts"
   },
   "latestObservedPost": {
-    "id": "2136217819234935272",
-    "text": "@Lumixlvow @niodev_ Yes",
-    "url": "https://x.com/thsottiaux/status/2136217819234935272",
-    "postCreatedAt": "2026-12-24T21:49:51.000Z"
+    "id": "2136547424890200433",
+    "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+    "url": "https://x.com/thsottiaux/status/2136547424890200433",
+    "postCreatedAt": "2026-12-25T19:39:35.000Z"
   },
   "latest": {
     "reset": {
-      "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
-      "id": "2134162240869916889",
-      "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
-      "url": "https://x.com/thsottiaux/status/2134162240869916889",
-      "postCreatedAt": "2026-12-19T05:41:43.000Z",
-      "detectedAt": "2026-12-19T07:37:34.459Z",
+      "version": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
+      "id": "2136547424890200433",
+      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+      "url": "https://x.com/thsottiaux/status/2136547424890200433",
+      "postCreatedAt": "2026-12-25T19:39:35.000Z",
+      "detectedAt": "2026-12-25T20:04:30.724Z",
       "events": [
         {
           "type": "reset",
-          "status": "announced",
-          "evidence": "Reset landing tomorrow by 4pm PST",
+          "status": "scheduled",
+          "evidence": "Reset lands before 1pm PST today",
           "time": {
-            "kind": "unknown",
-            "start": null,
+            "kind": "exact",
+            "start": "2026-12-25T21:00:00.000Z",
             "end": null,
-            "evidence": "Reset landing tomorrow by 4pm PST",
-            "note": "同一事件包含多个时间，需要核对原文"
+            "evidence": "1pm PST today"
           }
         }
       ],
@@ -69,6 +68,57 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
+      "id": "2136547424890200433",
+      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+      "url": "https://x.com/thsottiaux/status/2136547424890200433",
+      "postCreatedAt": "2026-12-25T19:39:35.000Z",
+      "detectedAt": "2026-12-25T20:04:30.724Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "Reset lands before 1pm PST today",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-25T21:00:00.000Z",
+            "end": null,
+            "evidence": "1pm PST today"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "9e98de30849cac1d0404e12db9a052ef222c4be7bec7be7eeac10983e6424788",
+      "id": "2136546872844271733",
+      "text": "What would you like under your Christmas tree this year?",
+      "url": "https://x.com/thsottiaux/status/2136546872844271733",
+      "postCreatedAt": "2026-12-25T19:37:24.000Z",
+      "detectedAt": "2026-12-25T20:04:30.703Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "What would you like under your Christmas tree this year?",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "What would you like under your Christmas tree this year?",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
       "id": "2135894450614550969",
@@ -528,58 +578,6 @@
             "start": null,
             "end": null,
             "evidence": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "df5a6854843b66e2aebc2bff30b90f8f84d5921959078ca9861c4769f92e514c",
-      "id": "2131853249791828287",
-      "text": "This was not real, but now it's real with GPT-6.3 Astra",
-      "url": "https://x.com/thsottiaux/status/2131853249791828287",
-      "postCreatedAt": "2026-12-12T20:46:37.000Z",
-      "detectedAt": "2026-12-13T07:20:36.185Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "This was not real, but now it's real with GPT-6.3 Astra",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "This was not real, but now it's real with GPT-6.3 Astra",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "be40cb128ae8e1b475a5a29da97896dece3a22d23589e584a779596f82b70efb",
-      "id": "2131850404975788448",
-      "text": "@zoedotai Talking about 5h limit on Plus 20 plan?",
-      "url": "https://x.com/thsottiaux/status/2131850404975788448",
-      "postCreatedAt": "2026-12-12T20:35:19.000Z",
-      "detectedAt": "2026-12-13T07:20:36.185Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@zoedotai Talking about 5h limit on Plus 20 plan?",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@zoedotai Talking about 5h limit on Plus 20 plan?",
             "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
           }
         }
