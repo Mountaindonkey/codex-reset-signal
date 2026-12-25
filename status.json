@@ -1,38 +1,39 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T20:04:31.007Z",
+  "updatedAt": "2026-12-25T23:53:01.451Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-25T20:04:30.724Z",
-    "lastSuccessAt": "2026-12-25T20:04:30.724Z",
+    "lastCheckedAt": "2026-12-25T23:53:01.283Z",
+    "lastSuccessAt": "2026-12-25T23:53:01.283Z",
     "lastRunStatus": "checked-3-posts"
   },
   "latestObservedPost": {
-    "id": "2136547424890200433",
-    "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
-    "url": "https://x.com/thsottiaux/status/2136547424890200433",
-    "postCreatedAt": "2026-12-25T19:39:35.000Z"
+    "id": "2136607024532292070",
+    "text": "@KinderDev I think someone must be paying him",
+    "url": "https://x.com/thsottiaux/status/2136607024532292070",
+    "postCreatedAt": "2026-12-25T23:36:25.000Z"
   },
   "latest": {
     "reset": {
-      "version": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
-      "id": "2136547424890200433",
-      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
-      "url": "https://x.com/thsottiaux/status/2136547424890200433",
-      "postCreatedAt": "2026-12-25T19:39:35.000Z",
-      "detectedAt": "2026-12-25T20:04:30.724Z",
+      "version": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
+      "id": "2136595292728484104",
+      "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+      "url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "postCreatedAt": "2026-12-25T22:49:48.000Z",
+      "detectedAt": "2026-12-25T23:53:01.283Z",
       "events": [
         {
           "type": "reset",
-          "status": "scheduled",
-          "evidence": "Reset lands before 1pm PST today",
+          "status": "announced",
+          "evidence": "Second reset landing tomorrow by 4pm PST",
           "time": {
-            "kind": "exact",
-            "start": "2026-12-25T21:00:00.000Z",
+            "kind": "unknown",
+            "start": null,
             "end": null,
-            "evidence": "1pm PST today"
+            "evidence": "Second reset landing tomorrow by 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
           }
         }
       ],
@@ -68,6 +69,32 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
+      "id": "2136595292728484104",
+      "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+      "url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "postCreatedAt": "2026-12-25T22:49:48.000Z",
+      "detectedAt": "2026-12-25T23:53:01.283Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Second reset landing tomorrow by 4pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Second reset landing tomorrow by 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
       "id": "2136547424890200433",
@@ -552,32 +579,6 @@
             "start": null,
             "end": null,
             "evidence": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "174149b930935950f14f6be9b171e6c22210cc408e8ddcfbb6b35486d05bfcb5",
-      "id": "2132177882277662828",
-      "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
-      "url": "https://x.com/thsottiaux/status/2132177882277662828",
-      "postCreatedAt": "2026-12-13T18:16:35.000Z",
-      "detectedAt": "2026-12-13T22:57:37.331Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
             "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
           }
         }
