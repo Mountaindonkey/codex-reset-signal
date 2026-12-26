@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T20:23:19.527Z",
+  "updatedAt": "2026-12-26T23:49:34.009Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-26T16:35:52.939Z",
-    "lastSuccessAt": "2026-12-26T16:35:52.939Z",
-    "lastRunStatus": "failed-1"
+    "lastCheckedAt": "2026-12-26T23:49:33.492Z",
+    "lastSuccessAt": "2026-12-26T23:49:33.492Z",
+    "lastRunStatus": "checked-4-posts"
   },
   "latestObservedPost": {
-    "id": "2136714611739308541",
-    "text": "@zhoushuijie @kimmonismus Watch me",
-    "url": "https://x.com/thsottiaux/status/2136714611739308541",
-    "postCreatedAt": "2026-12-26T06:43:56.000Z"
+    "id": "2136951193494839677",
+    "text": "@javpixel_art You have 10 mins",
+    "url": "https://x.com/thsottiaux/status/2136951193494839677",
+    "postCreatedAt": "2026-12-26T22:24:01.000Z"
   },
   "latest": {
     "reset": {
@@ -69,6 +69,58 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "880fe1c9f2a2a8bcc9590baf140d3c18f6e783d902fc15fd25779ba2f55c38e6",
+      "id": "2136951193494839677",
+      "text": "@javpixel_art You have 10 mins",
+      "url": "https://x.com/thsottiaux/status/2136951193494839677",
+      "postCreatedAt": "2026-12-26T22:24:01.000Z",
+      "detectedAt": "2026-12-26T23:49:33.492Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@javpixel_art You have 10 mins",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@javpixel_art You have 10 mins",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "efd994ccb6ed59ed7cd26c8a4f741bd82e068dbefbaf88701667eb3a43a6f439",
+      "id": "2136950577896870018",
+      "text": "Give it 15 mins, should be all set",
+      "url": "https://x.com/thsottiaux/status/2136950577896870018",
+      "postCreatedAt": "2026-12-26T22:21:35.000Z",
+      "detectedAt": "2026-12-26T23:49:33.492Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Give it 15 mins, should be all set",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Give it 15 mins, should be all set",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
       "id": "2136595292728484104",
@@ -527,58 +579,6 @@
             "start": null,
             "end": null,
             "evidence": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out.",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "1028d3bd4d5e10b53f5e728902c5eb7efebfc56aca4871416cfde7d8de523631",
-      "id": "2132328102026199477",
-      "text": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
-      "url": "https://x.com/thsottiaux/status/2132328102026199477",
-      "postCreatedAt": "2026-12-14T04:13:30.000Z",
-      "detectedAt": "2026-12-14T10:29:12.097Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "0f3581c4c0757758fa98ebfbd7c2d53b844030b55004afe8c49da565e019e2f2",
-      "id": "2132228712339001574",
-      "text": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
-      "url": "https://x.com/thsottiaux/status/2132228712339001574",
-      "postCreatedAt": "2026-12-13T21:38:34.000Z",
-      "detectedAt": "2026-12-13T22:57:37.332Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
             "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
           }
         }
