@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2136996318010884315",
-  "lastCheckedAt": "2026-12-27T02:54:30.538Z",
-  "lastSuccessAt": "2026-12-27T02:54:30.538Z",
-  "lastRunStatus": "failed-1",
-  "postsScanned": 476,
+  "sinceId": "2137032230476333092",
+  "lastCheckedAt": "2026-12-27T20:58:42.174Z",
+  "lastSuccessAt": "2026-12-27T20:58:42.174Z",
+  "lastRunStatus": "checked-2-posts",
+  "postsScanned": 478,
   "matches": [
     {
       "version": "d10741bd588789808b10315b485018502c815cb6dc88df3359b96b5d438ce388",
@@ -1045,14 +1045,16 @@
     "2136995622184190262": "0f0bab53b272a73cbc451c64947c9e052eb476274754b8fa19b0862cbee8e157",
     "2136995636528726368": "57a399a563ad9a8a4534a3017f8b14b50b87cce7f9922c30b3f845f003b535a7",
     "2136995950824673692": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
-    "2136996318010884315": "d10741bd588789808b10315b485018502c815cb6dc88df3359b96b5d438ce388"
+    "2136996318010884315": "d10741bd588789808b10315b485018502c815cb6dc88df3359b96b5d438ce388",
+    "2137031908076986797": "5b290d492b409bd5630a068c0f77f493ee3834da6e3b920462fe8bab48d1ed13",
+    "2137032230476333092": "1ffe5133f44a04b220d37b0cb68a59cc193ba9b6add0dca4294511c523e65e9d"
   },
   "latestObservedPost": {
-    "id": "2136996318010884315",
-    "canonicalId": "2136996318010884315",
-    "text": "@AIDispatchLab Better be on top of your token game with a name like that",
-    "createdAt": "2026-12-27T01:23:20.000Z",
-    "url": "https://x.com/thsottiaux/status/2136996318010884315",
+    "id": "2137032230476333092",
+    "canonicalId": "2137032230476333092",
+    "text": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do",
+    "createdAt": "2026-12-27T03:46:02.000Z",
+    "url": "https://x.com/thsottiaux/status/2137032230476333092",
     "media": []
   },
   "eventParserVersion": 5
