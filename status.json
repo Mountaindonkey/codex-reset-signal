@@ -1,39 +1,38 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T23:49:34.009Z",
+  "updatedAt": "2026-12-27T02:54:30.815Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-26T23:49:33.492Z",
-    "lastSuccessAt": "2026-12-26T23:49:33.492Z",
-    "lastRunStatus": "checked-4-posts"
+    "lastCheckedAt": "2026-12-27T02:54:30.538Z",
+    "lastSuccessAt": "2026-12-27T02:54:30.538Z",
+    "lastRunStatus": "checked-6-posts"
   },
   "latestObservedPost": {
-    "id": "2136951193494839677",
-    "text": "@javpixel_art You have 10 mins",
-    "url": "https://x.com/thsottiaux/status/2136951193494839677",
-    "postCreatedAt": "2026-12-26T22:24:01.000Z"
+    "id": "2136996318010884315",
+    "text": "@AIDispatchLab Better be on top of your token game with a name like that",
+    "url": "https://x.com/thsottiaux/status/2136996318010884315",
+    "postCreatedAt": "2026-12-27T01:23:20.000Z"
   },
   "latest": {
     "reset": {
-      "version": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
-      "id": "2136595292728484104",
-      "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
-      "url": "https://x.com/thsottiaux/status/2136595292728484104",
-      "postCreatedAt": "2026-12-25T22:49:48.000Z",
-      "detectedAt": "2026-12-25T23:53:01.283Z",
+      "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
+      "id": "2136995950824673692",
+      "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
+      "url": "https://x.com/thsottiaux/status/2136995950824673692",
+      "postCreatedAt": "2026-12-27T01:21:52.000Z",
+      "detectedAt": "2026-12-27T02:54:30.538Z",
       "events": [
         {
           "type": "reset",
-          "status": "announced",
-          "evidence": "Second reset landing tomorrow by 4pm PST",
+          "status": "completed",
+          "evidence": "Plus reset got a bit stuck, but done now",
           "time": {
-            "kind": "unknown",
-            "start": null,
+            "kind": "exact",
+            "start": "2026-12-27T01:21:52.000Z",
             "end": null,
-            "evidence": "Second reset landing tomorrow by 4pm PST",
-            "note": "同一事件包含多个时间，需要核对原文"
+            "evidence": "now"
           }
         }
       ],
@@ -69,6 +68,57 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "d10741bd588789808b10315b485018502c815cb6dc88df3359b96b5d438ce388",
+      "id": "2136996318010884315",
+      "text": "@AIDispatchLab Better be on top of your token game with a name like that",
+      "url": "https://x.com/thsottiaux/status/2136996318010884315",
+      "postCreatedAt": "2026-12-27T01:23:20.000Z",
+      "detectedAt": "2026-12-27T02:54:30.538Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@AIDispatchLab Better be on top of your token game with a name like that",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@AIDispatchLab Better be on top of your token game with a name like that",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
+      "id": "2136995950824673692",
+      "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
+      "url": "https://x.com/thsottiaux/status/2136995950824673692",
+      "postCreatedAt": "2026-12-27T01:21:52.000Z",
+      "detectedAt": "2026-12-27T02:54:30.538Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "completed",
+          "evidence": "Plus reset got a bit stuck, but done now",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-27T01:21:52.000Z",
+            "end": null,
+            "evidence": "now"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "880fe1c9f2a2a8bcc9590baf140d3c18f6e783d902fc15fd25779ba2f55c38e6",
       "id": "2136951193494839677",
@@ -527,58 +577,6 @@
             "start": null,
             "end": null,
             "evidence": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is coming to chat!",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "0162e8c710817767abe9954349248f61c6623fee84894d6e979af16110cac6a9",
-      "id": "2132339597275463889",
-      "text": "Will select randomly from DMs over next hour.",
-      "url": "https://x.com/thsottiaux/status/2132339597275463889",
-      "postCreatedAt": "2026-12-14T04:59:11.000Z",
-      "detectedAt": "2026-12-14T10:29:12.097Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Will select randomly from DMs over next hour.",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Will select randomly from DMs over next hour.",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "93fed491c4d635df9f4bfe438ea1d7e0094790af8b5e15832ac22e1b72a6315b",
-      "id": "2132339476580172101",
-      "text": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out.",
-      "url": "https://x.com/thsottiaux/status/2132339476580172101",
-      "postCreatedAt": "2026-12-14T04:58:42.000Z",
-      "detectedAt": "2026-12-14T10:29:12.097Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out.",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out.",
             "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
           }
         }
