@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T00:42:33.782Z",
+  "updatedAt": "2026-12-28T07:26:04.573Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-27T20:58:42.174Z",
-    "lastSuccessAt": "2026-12-27T20:58:42.174Z",
-    "lastRunStatus": "failed-1"
+    "lastCheckedAt": "2026-12-28T07:26:04.393Z",
+    "lastSuccessAt": "2026-12-28T07:26:04.393Z",
+    "lastRunStatus": "checked-1-posts"
   },
   "latestObservedPost": {
-    "id": "2137032230476333092",
-    "text": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do",
-    "url": "https://x.com/thsottiaux/status/2137032230476333092",
-    "postCreatedAt": "2026-12-27T03:46:02.000Z"
+    "id": "2137338978378641753",
+    "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+    "url": "https://x.com/thsottiaux/status/2137338978378641753",
+    "postCreatedAt": "2026-12-28T00:04:56.000Z"
   },
   "latest": {
     "reset": {
@@ -68,6 +68,32 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "460995fbb6281df99a96e4dc90b1bc60d457313bcc875e0c7a41ad8633ce26bd",
+      "id": "2137338978378641753",
+      "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+      "url": "https://x.com/thsottiaux/status/2137338978378641753",
+      "postCreatedAt": "2026-12-28T00:04:56.000Z",
+      "detectedAt": "2026-12-28T07:26:04.392Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "d10741bd588789808b10315b485018502c815cb6dc88df3359b96b5d438ce388",
       "id": "2136996318010884315",
@@ -551,32 +577,6 @@
             "start": null,
             "end": null,
             "evidence": "Rolling out to Pro today, and Plus and Business over the next few days.",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "68afec191aab45f34e846494e429fcdbe9585d399c33ef7222d50ccf5d88d9d8",
-      "id": "2132540349994438860",
-      "text": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is coming to chat!",
-      "url": "https://x.com/thsottiaux/status/2132540349994438860",
-      "postCreatedAt": "2026-12-14T18:16:54.000Z",
-      "detectedAt": "2026-12-15T07:53:34.512Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is coming to chat!",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is coming to chat!",
             "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
           }
         }
