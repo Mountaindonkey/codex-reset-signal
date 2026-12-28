@@ -4,15 +4,14 @@
   "keyword": "reset",
   "userId": "1953337039510003712",
   "sinceId": "2137338978378641753",
-  "lastCheckedAt": "2026-12-28T07:26:04.393Z",
-  "lastSuccessAt": "2026-12-28T07:26:04.393Z",
-  "lastRunStatus": "checked-1-posts",
+  "lastCheckedAt": "2026-12-28T18:00:32.302Z",
+  "lastSuccessAt": "2026-12-28T18:00:32.302Z",
+  "lastRunStatus": "checked-0-posts",
   "postsScanned": 479,
   "matches": [
     {
       "version": "460995fbb6281df99a96e4dc90b1bc60d457313bcc875e0c7a41ad8633ce26bd",
       "id": "2137338978378641753",
-      "canonicalId": "2137338978378641753",
       "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
       "createdAt": "2026-12-28T00:04:56.000Z",
       "url": "https://x.com/thsottiaux/status/2137338978378641753",
@@ -32,11 +31,11 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-28T07:26:04.398Z",
       "channels": [
         "github-actions",
         "email"
-      ],
-      "notifiedAt": "2026-12-28T07:26:04.398Z"
+      ]
     },
     {
       "version": "d10741bd588789808b10315b485018502c815cb6dc88df3359b96b5d438ce388",
