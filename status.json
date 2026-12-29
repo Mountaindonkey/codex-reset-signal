@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T16:49:26.705Z",
+  "updatedAt": "2026-12-29T22:28:10.560Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-29T16:49:26.700Z",
-    "lastSuccessAt": "2026-12-29T16:49:26.700Z",
-    "lastRunStatus": "checked-0-posts"
+    "lastCheckedAt": "2026-12-29T22:28:10.361Z",
+    "lastSuccessAt": "2026-12-29T22:28:10.361Z",
+    "lastRunStatus": "checked-2-posts"
   },
   "latestObservedPost": {
-    "id": "2137718503365054966",
-    "text": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half the tokens.\n\nThe text hasn't changed. Only the machine reading it has.\n\nYou see, there is no universal token.\n\nAnd yet, entire industries are comparing the price of a million of them.\n\nBut we're barely scratching the surface.\n\nWhat if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question?\n\nOne model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning.\n\nNow throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent.\n\nSuddenly, that cheap million tokens doesn't look so cheap anymore.\n\nYou've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. \n\nNow tell me… what exactly have you been optimizing for?",
-    "url": "https://x.com/thsottiaux/status/2137718503365054966",
-    "postCreatedAt": "2026-12-29T01:13:02.000Z"
+    "id": "2138024890246799435",
+    "text": "@AdamHoltererer Need this for groceries",
+    "url": "https://x.com/thsottiaux/status/2138024890246799435",
+    "postCreatedAt": "2026-12-29T21:30:31.000Z"
   },
   "latest": {
     "reset": {
@@ -69,6 +69,32 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "4bc0540da3fc503bc401997d005f60383cd0847f4de8b2b75f63f31e8318510e",
+      "id": "2137980066672112019",
+      "text": "Morning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should?",
+      "url": "https://x.com/thsottiaux/status/2137980066672112019",
+      "postCreatedAt": "2026-12-29T18:32:24.000Z",
+      "detectedAt": "2026-12-29T22:28:10.359Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Morning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should?",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Morning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should?",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "9bb38f55ba60de88c3bdefbed01886e54ff5c36fb2166f681a22de677c5bf242",
       "id": "2137718503365054966",
@@ -551,32 +577,6 @@
             "start": null,
             "end": null,
             "evidence": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "2122248eb8f56d25878ef1619738b3540aee7d72e5195cc45d4516976569aa51",
-      "id": "2133735828254077216",
-      "text": "So many tokens, such little time",
-      "url": "https://x.com/thsottiaux/status/2133735828254077216",
-      "postCreatedAt": "2026-12-18T01:27:19.000Z",
-      "detectedAt": "2026-12-18T08:19:15.922Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "So many tokens, such little time",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "So many tokens, such little time",
             "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
           }
         }
