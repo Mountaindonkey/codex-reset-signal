@@ -1,38 +1,39 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T18:00:32.342Z",
+  "updatedAt": "2026-12-29T01:41:52.796Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-28T18:00:32.302Z",
-    "lastSuccessAt": "2026-12-28T18:00:32.302Z",
-    "lastRunStatus": "checked-0-posts"
+    "lastCheckedAt": "2026-12-29T01:41:52.479Z",
+    "lastSuccessAt": "2026-12-29T01:41:52.479Z",
+    "lastRunStatus": "checked-4-posts"
   },
   "latestObservedPost": {
-    "id": "2137338978378641753",
-    "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
-    "url": "https://x.com/thsottiaux/status/2137338978378641753",
-    "postCreatedAt": "2026-12-28T00:04:56.000Z"
+    "id": "2137718503365054966",
+    "text": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half the tokens.\n\nThe text hasn't changed. Only the machine reading it has.\n\nYou see, there is no universal token.\n\nAnd yet, entire industries are comparing the price of a million of them.\n\nBut we're barely scratching the surface.\n\nWhat if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question?\n\nOne model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning.\n\nNow throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent.\n\nSuddenly, that cheap million tokens doesn't look so cheap anymore.\n\nYou've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. \n\nNow tell me… what exactly have you been optimizing for?",
+    "url": "https://x.com/thsottiaux/status/2137718503365054966",
+    "postCreatedAt": "2026-12-29T01:13:02.000Z"
   },
   "latest": {
     "reset": {
-      "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
-      "id": "2136995950824673692",
-      "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
-      "url": "https://x.com/thsottiaux/status/2136995950824673692",
-      "postCreatedAt": "2026-12-27T01:21:52.000Z",
-      "detectedAt": "2026-12-27T02:54:30.538Z",
+      "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
+      "id": "2137714741552595054",
+      "text": "@mgeorgi We will reset again tomorrow",
+      "url": "https://x.com/thsottiaux/status/2137714741552595054",
+      "postCreatedAt": "2026-12-29T00:58:05.000Z",
+      "detectedAt": "2026-12-29T01:41:52.477Z",
       "events": [
         {
           "type": "reset",
-          "status": "completed",
-          "evidence": "Plus reset got a bit stuck, but done now",
+          "status": "scheduled",
+          "evidence": "@mgeorgi We will reset again tomorrow",
           "time": {
-            "kind": "exact",
-            "start": "2026-12-27T01:21:52.000Z",
-            "end": null,
-            "evidence": "now"
+            "kind": "date",
+            "start": "2026-12-29T08:58:05.000Z",
+            "end": "2026-12-30T08:58:05.000Z",
+            "evidence": "tomorrow",
+            "note": "按配置假设原文时区为 America/Los_Angeles"
           }
         }
       ],
@@ -68,6 +69,109 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "9bb38f55ba60de88c3bdefbed01886e54ff5c36fb2166f681a22de677c5bf242",
+      "id": "2137718503365054966",
+      "text": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half the tokens.\n\nThe text hasn't changed. Only the machine reading it has.\n\nYou see, there is no universal token.\n\nAnd yet, entire industries are comparing the price of a million of them.\n\nBut we're barely scratching the surface.\n\nWhat if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question?\n\nOne model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning.\n\nNow throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent.\n\nSuddenly, that cheap million tokens doesn't look so cheap anymore.\n\nYou've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. \n\nNow tell me… what exactly have you been optimizing for?",
+      "url": "https://x.com/thsottiaux/status/2137718503365054966",
+      "postCreatedAt": "2026-12-29T01:13:02.000Z",
+      "detectedAt": "2026-12-29T01:41:52.479Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half the tokens.\n\nThe text hasn't changed. Only the machine reading it has.\n\nYou see, there is no universal token.\n\nAnd yet, entire industries are comparing the price of a million of them.\n\nBut we're barely scratching the surface.\n\nWhat if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question?\n\nOne model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning.\n\nNow throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent.\n\nSuddenly, that cheap million tokens doesn't look so cheap anymore.\n\nYou've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. \n\nNow tell me… what exactly have you been optimizing for?",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half the tokens.\n\nThe text hasn't changed. Only the machine reading it has.\n\nYou see, there is no universal token.\n\nAnd yet, entire industries are comparing the price of a million of them.\n\nBut we're barely scratching the surface.\n\nWhat if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question?\n\nOne model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning.\n\nNow throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent.\n\nSuddenly, that cheap million tokens doesn't look so cheap anymore.\n\nYou've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. \n\nNow tell me… what exactly have you been optimizing for?",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "0a07a1d6d05768bb8d4059c52b45c0849c0f498785510acb949dd483e46eb236",
+      "id": "2137716780995125550",
+      "text": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how deep the token rabbit hole goes. And teach you a thing or two about task efficiency while we're at it.",
+      "url": "https://x.com/thsottiaux/status/2137716780995125550",
+      "postCreatedAt": "2026-12-29T01:06:12.000Z",
+      "detectedAt": "2026-12-29T01:41:52.479Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how deep the token rabbit hole goes. And teach you a thing or two about task efficiency while we're at it.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how deep the token rabbit hole goes. And teach you a thing or two about task efficiency while we're at it.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
+      "id": "2137714741552595054",
+      "text": "@mgeorgi We will reset again tomorrow",
+      "url": "https://x.com/thsottiaux/status/2137714741552595054",
+      "postCreatedAt": "2026-12-29T00:58:05.000Z",
+      "detectedAt": "2026-12-29T01:41:52.477Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "@mgeorgi We will reset again tomorrow",
+          "time": {
+            "kind": "date",
+            "start": "2026-12-29T08:58:05.000Z",
+            "end": "2026-12-30T08:58:05.000Z",
+            "evidence": "tomorrow",
+            "note": "按配置假设原文时区为 America/Los_Angeles"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "4170c932fe591d962a3d7ef600907df72a7156f8dfa4a87f7871da3fc1e3544a",
+      "id": "2137685978311720999",
+      "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "postCreatedAt": "2026-12-28T23:03:48.000Z",
+      "detectedAt": "2026-12-29T01:41:52.355Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-29T00:00:00.000Z",
+            "end": null,
+            "evidence": "4pm PST"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "460995fbb6281df99a96e4dc90b1bc60d457313bcc875e0c7a41ad8633ce26bd",
       "id": "2137338978378641753",
@@ -473,110 +577,6 @@
             "start": null,
             "end": null,
             "evidence": "So many tokens, such little time",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "60cc33d0e5caf46d02b309852a87e6ee483a9ed11d8ddefdc615ce08d2b20ea1",
-      "id": "2132596901283504283",
-      "text": "@signulll Fixed today with chat &amp; work merging",
-      "url": "https://x.com/thsottiaux/status/2132596901283504283",
-      "postCreatedAt": "2026-12-14T22:01:37.000Z",
-      "detectedAt": "2026-12-15T07:53:34.514Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@signulll Fixed today with chat &amp; work merging",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@signulll Fixed today with chat &amp; work merging",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "20db4daea66b8ed790ac2f3d0ed593c2b791db605a8d1892fa4338660a103ec7",
-      "id": "2132579380165849579",
-      "text": "48 days later\n\nNarrator: It turns out, they indeed had locked in.",
-      "url": "https://x.com/thsottiaux/status/2132579380165849579",
-      "postCreatedAt": "2026-12-14T20:52:00.000Z",
-      "detectedAt": "2026-12-15T07:53:34.514Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "48 days later\n\nNarrator: It turns out, they indeed had locked in.",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "48 days later\n\nNarrator: It turns out, they indeed had locked in.",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "6ccb7c85875914b59fd0063c4641c4a451a9d32fcb310f47d280510e4c43685d",
-      "id": "2132542840286879982",
-      "text": "Livestream at 11am PST. Something fast.",
-      "url": "https://x.com/thsottiaux/status/2132542840286879982",
-      "postCreatedAt": "2026-12-14T18:26:48.000Z",
-      "detectedAt": "2026-12-15T07:53:34.514Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Livestream at 11am PST. Something fast.",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Livestream at 11am PST. Something fast.",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "61c283d5efdb0e0b98fed30c1cc0aef5644f42411b761feab2f6fba297cc2c0f",
-      "id": "2132540379354513494",
-      "text": "Rolling out to Pro today, and Plus and Business over the next few days.",
-      "url": "https://x.com/thsottiaux/status/2132540379354513494",
-      "postCreatedAt": "2026-12-14T18:17:01.000Z",
-      "detectedAt": "2026-12-15T07:53:34.513Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Rolling out to Pro today, and Plus and Business over the next few days.",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Rolling out to Pro today, and Plus and Business over the next few days.",
             "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
           }
         }
