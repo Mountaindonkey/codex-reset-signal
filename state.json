@@ -6,13 +6,12 @@
   "sinceId": "2138087855608275015",
   "lastCheckedAt": "2026-12-30T02:54:15.300Z",
   "lastSuccessAt": "2026-12-30T02:54:15.300Z",
-  "lastRunStatus": "checked-3-posts",
+  "lastRunStatus": "failed-1",
   "postsScanned": 488,
   "matches": [
     {
       "version": "315830a4022d74124799d7be8630cef7d20ade3969c7321f223a0d5c9726cce5",
       "id": "2138086935554113935",
-      "canonicalId": "2138086935554113935",
       "text": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.",
       "createdAt": "2026-12-30T01:37:03.000Z",
       "url": "https://x.com/thsottiaux/status/2138086935554113935",
@@ -32,11 +31,11 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-30T02:54:15.303Z",
       "channels": [
         "github-actions",
         "email"
-      ],
-      "notifiedAt": "2026-12-30T02:54:15.303Z"
+      ]
     },
     {
       "version": "4bc0540da3fc503bc401997d005f60383cd0847f4de8b2b75f63f31e8318510e",
