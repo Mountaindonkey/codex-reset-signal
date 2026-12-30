@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T22:28:10.560Z",
+  "updatedAt": "2026-12-30T02:54:15.484Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-29T22:28:10.361Z",
-    "lastSuccessAt": "2026-12-29T22:28:10.361Z",
-    "lastRunStatus": "checked-2-posts"
+    "lastCheckedAt": "2026-12-30T02:54:15.300Z",
+    "lastSuccessAt": "2026-12-30T02:54:15.300Z",
+    "lastRunStatus": "checked-3-posts"
   },
   "latestObservedPost": {
-    "id": "2138024890246799435",
-    "text": "@AdamHoltererer Need this for groceries",
-    "url": "https://x.com/thsottiaux/status/2138024890246799435",
-    "postCreatedAt": "2026-12-29T21:30:31.000Z"
+    "id": "2138087855608275015",
+    "text": "@Orion_DesignsX ok",
+    "url": "https://x.com/thsottiaux/status/2138087855608275015",
+    "postCreatedAt": "2026-12-30T01:40:43.000Z"
   },
   "latest": {
     "reset": {
@@ -69,6 +69,32 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "315830a4022d74124799d7be8630cef7d20ade3969c7321f223a0d5c9726cce5",
+      "id": "2138086935554113935",
+      "text": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.",
+      "url": "https://x.com/thsottiaux/status/2138086935554113935",
+      "postCreatedAt": "2026-12-30T01:37:03.000Z",
+      "detectedAt": "2026-12-30T02:54:15.300Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "4bc0540da3fc503bc401997d005f60383cd0847f4de8b2b75f63f31e8318510e",
       "id": "2137980066672112019",
@@ -552,32 +578,6 @@
             "end": null,
             "evidence": "Reset landing tomorrow by 4pm PST",
             "note": "同一事件包含多个时间，需要核对原文"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "60da76f90edabc0a7bdb28a4ad1acd53c98e339b12f007f1f857d75c292f6517",
-      "id": "2134009075126161575",
-      "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
-      "url": "https://x.com/thsottiaux/status/2134009075126161575",
-      "postCreatedAt": "2026-12-18T19:33:06.000Z",
-      "detectedAt": "2026-12-18T19:42:50.517Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
           }
         }
       ],
