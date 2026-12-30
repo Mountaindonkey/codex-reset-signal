@@ -3,12 +3,41 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2138187410047631381",
-  "lastCheckedAt": "2026-12-30T17:38:12.440Z",
-  "lastSuccessAt": "2026-12-30T17:38:12.440Z",
-  "lastRunStatus": "checked-3-posts",
-  "postsScanned": 491,
+  "sinceId": "2138401327361507837",
+  "lastCheckedAt": "2026-12-30T22:56:23.610Z",
+  "lastSuccessAt": "2026-12-30T22:56:23.610Z",
+  "lastRunStatus": "checked-6-posts",
+  "postsScanned": 497,
   "matches": [
+    {
+      "version": "a6ca3e434b7f40fd166d9da359df4648fd087cd662f9799b4da78b6266901088",
+      "id": "2138391633905508386",
+      "canonicalId": "2138391633905508386",
+      "text": "@rileybrown Team has been super hard at it. Improved a lot over the last month. Tell us if there is more you think we should push on, there are still two days in 2026.",
+      "createdAt": "2026-12-30T21:47:49.000Z",
+      "url": "https://x.com/thsottiaux/status/2138391633905508386",
+      "media": [],
+      "detectedAt": "2026-12-30T22:56:23.610Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@rileybrown Team has been super hard at it. Improved a lot over the last month. Tell us if there is more you think we should push on, there are still two days in 2026.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@rileybrown Team has been super hard at it. Improved a lot over the last month. Tell us if there is more you think we should push on, there are still two days in 2026.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions",
+        "email"
+      ],
+      "notifiedAt": "2026-12-30T22:56:23.613Z"
+    },
     {
       "version": "315830a4022d74124799d7be8630cef7d20ade3969c7321f223a0d5c9726cce5",
       "id": "2138086935554113935",
@@ -537,34 +566,6 @@
         "github-actions",
         "email"
       ]
-    },
-    {
-      "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
-      "id": "2134162240869916889",
-      "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
-      "createdAt": "2026-12-19T05:41:43.000Z",
-      "url": "https://x.com/thsottiaux/status/2134162240869916889",
-      "media": [],
-      "detectedAt": "2026-12-19T07:37:34.459Z",
-      "events": [
-        {
-          "type": "reset",
-          "status": "announced",
-          "evidence": "Reset landing tomorrow by 4pm PST",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Reset landing tomorrow by 4pm PST",
-            "note": "同一事件包含多个时间，需要核对原文"
-          }
-        }
-      ],
-      "notifiedAt": "2026-12-19T07:37:34.463Z",
-      "channels": [
-        "github-actions",
-        "email"
-      ]
     }
   ],
   "outbox": [],
@@ -1059,14 +1060,20 @@
     "2138087855608275015": "22bcd4f27dcc3cafd12886aacc1dcc26c9bbb2b479604c7251beb23381f10e8c",
     "2138183421675569180": "a32e25d80d219ad5301b244a626132a7105fffcaf02a957c7767c7947c3ef5cb",
     "2138184585750180332": "92d37eada460e333e21ad97c3516d3d33c79d17fd516fa2d50f240cc966140bf",
-    "2138187410047631381": "d9a0188fdacea8d9364b2a4f20c29302b2fdde073783c75a876112341a5235fc"
+    "2138187410047631381": "d9a0188fdacea8d9364b2a4f20c29302b2fdde073783c75a876112341a5235fc",
+    "2138391202001297668": "e92c08abcf5bf48758c0a19e62db05e97197477cdd8c9d40859d3757931bf4c6",
+    "2138391633905508386": "a6ca3e434b7f40fd166d9da359df4648fd087cd662f9799b4da78b6266901088",
+    "2138392508099121291": "69a5dfeae3a30ae006dcfbd86f33aeb4939be113ea4dce59f453ecf3a5a13556",
+    "2138396989427707926": "552e65ff313bebb90459a08f1cb13a7d34483f253dc893fe6ea81b8105a60bfe",
+    "2138400778054504849": "b589123eeaa2b299dc8f29065a56a8791270b947c9814a70f608154a39ad7a7e",
+    "2138401327361507837": "aec496f230e24375140e7644f7b7eebbeb409f86e8246ec2a9e2e28ca4568ade"
   },
   "latestObservedPost": {
-    "id": "2138187410047631381",
-    "canonicalId": "2138187410047631381",
-    "text": "Time of the day should not matter.\n\nIf you can share more details in DM on history on/off then can take a look with the team, it definitely influences behavior based on past feedback and trajectories, but what you’re describing sounds more drastic.\n\nIf you want to truly push it, ask to increase the configuration for max subagents to 16 or 32 and use ultra.",
-    "createdAt": "2026-12-30T08:16:18.000Z",
-    "url": "https://x.com/thsottiaux/status/2138187410047631381",
+    "id": "2138401327361507837",
+    "canonicalId": "2138401327361507837",
+    "text": "@ishuagra02 Just chit chatting with Taelin to see how we can help. But let's get you 100k followers shall we",
+    "createdAt": "2026-12-30T22:26:20.000Z",
+    "url": "https://x.com/thsottiaux/status/2138401327361507837",
     "media": []
   },
   "eventParserVersion": 5
