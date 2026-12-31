@@ -6,13 +6,12 @@
   "sinceId": "2138401327361507837",
   "lastCheckedAt": "2026-12-30T22:56:23.610Z",
   "lastSuccessAt": "2026-12-30T22:56:23.610Z",
-  "lastRunStatus": "checked-6-posts",
+  "lastRunStatus": "failed-1",
   "postsScanned": 497,
   "matches": [
     {
       "version": "a6ca3e434b7f40fd166d9da359df4648fd087cd662f9799b4da78b6266901088",
       "id": "2138391633905508386",
-      "canonicalId": "2138391633905508386",
       "text": "@rileybrown Team has been super hard at it. Improved a lot over the last month. Tell us if there is more you think we should push on, there are still two days in 2026.",
       "createdAt": "2026-12-30T21:47:49.000Z",
       "url": "https://x.com/thsottiaux/status/2138391633905508386",
@@ -32,11 +31,11 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-30T22:56:23.613Z",
       "channels": [
         "github-actions",
         "email"
-      ],
-      "notifiedAt": "2026-12-30T22:56:23.613Z"
+      ]
     },
     {
       "version": "315830a4022d74124799d7be8630cef7d20ade3969c7321f223a0d5c9726cce5",
