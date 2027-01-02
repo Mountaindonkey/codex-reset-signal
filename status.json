@@ -1,38 +1,62 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T01:49:14.282Z",
+  "updatedAt": "2027-01-02T08:35:03.886Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-30T22:56:23.610Z",
-    "lastSuccessAt": "2026-12-30T22:56:23.610Z",
+    "lastCheckedAt": "2027-01-02T08:35:02.999Z",
+    "lastSuccessAt": "2027-01-02T08:35:02.999Z",
     "lastRunStatus": "failed-1"
   },
   "latestObservedPost": {
-    "id": "2138401327361507837",
-    "text": "@ishuagra02 Just chit chatting with Taelin to see how we can help. But let's get you 100k followers shall we",
-    "url": "https://x.com/thsottiaux/status/2138401327361507837",
-    "postCreatedAt": "2026-12-30T22:26:20.000Z"
+    "id": "2139257967505821772",
+    "text": "What would you like to see us fix or ship in January? Let's see how many we can make happen.",
+    "url": "https://x.com/thsottiaux/status/2139257967505821772",
+    "postCreatedAt": "2027-01-02T07:10:19.000Z"
   },
   "latest": {
     "reset": {
-      "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
-      "id": "2137714741552595054",
-      "text": "@mgeorgi We will reset again tomorrow",
-      "url": "https://x.com/thsottiaux/status/2137714741552595054",
-      "postCreatedAt": "2026-12-29T00:58:05.000Z",
-      "detectedAt": "2026-12-29T01:41:52.477Z",
+      "version": "5db4f6937a357c9db17c97277dddad26d61abdf59bdb56cc47ffadebf74b9090",
+      "id": "2138488687654748540",
+      "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "postCreatedAt": "2026-12-31T04:13:28.000Z",
+      "detectedAt": "2027-01-02T08:35:02.999Z",
       "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Humans here decide when to reset your rate limits",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Humans here decide when to reset your rate limits",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "I know some of you trust me less now when I say that was the last reset of the year",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "I know some of you trust me less now when I say that was the last reset of the year",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
         {
           "type": "reset",
           "status": "scheduled",
-          "evidence": "@mgeorgi We will reset again tomorrow",
+          "evidence": "In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one",
           "time": {
             "kind": "date",
-            "start": "2026-12-29T08:58:05.000Z",
-            "end": "2026-12-30T08:58:05.000Z",
-            "evidence": "tomorrow",
+            "start": "2027-12-30T08:13:28.000Z",
+            "end": "2027-12-31T08:13:28.000Z",
+            "evidence": "the year",
             "note": "按配置假设原文时区为 America/Los_Angeles"
           }
         }
@@ -69,6 +93,314 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "fb656ee70745e231186cba24b4c5aced5e12705299b077f9b586bd03d347ccc2",
+      "id": "2139257967505821772",
+      "text": "What would you like to see us fix or ship in January? Let's see how many we can make happen.",
+      "url": "https://x.com/thsottiaux/status/2139257967505821772",
+      "postCreatedAt": "2027-01-02T07:10:19.000Z",
+      "detectedAt": "2027-01-02T08:35:02.999Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "What would you like to see us fix or ship in January? Let's see how many we can make happen.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "What would you like to see us fix or ship in January? Let's see how many we can make happen.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
+    {
+      "version": "c93eaf9d1f5e676fcc577724fa3166c62ed9c30422540a6b73fdec7634b22d28",
+      "id": "2139094921131041121",
+      "text": "@trq212 @Yuchenj_UW Sir, I’m in charge of resets",
+      "url": "https://x.com/thsottiaux/status/2139094921131041121",
+      "postCreatedAt": "2027-01-01T20:22:26.000Z",
+      "detectedAt": "2027-01-02T08:35:02.999Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@trq212 @Yuchenj_UW Sir, I’m in charge of resets",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@trq212 @Yuchenj_UW Sir, I’m in charge of resets",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "f647428c79c08aa439a2239b2ea44b20526eeed0b8ec58a138dcd0867f5c383b",
+      "id": "2138880492208574536",
+      "text": "@stephendayai Update on deletion, we've gone through the setup and have started batch deletion. This will take an estimate of 5 days to complete at current pace and we're looking at ways to speed it up.",
+      "url": "https://x.com/thsottiaux/status/2138880492208574536",
+      "postCreatedAt": "2027-01-01T06:10:22.000Z",
+      "detectedAt": "2027-01-02T08:35:02.999Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@stephendayai Update on deletion, we've gone through the setup and have started batch deletion. This will take an estimate of 5 days to complete at current pace and we're looking at ways to speed it up.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@stephendayai Update on deletion, we've gone through the setup and have started batch deletion. This will take an estimate of 5 days to complete at current pace and we're looking at ways to speed it up.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "1539e4e17da61aeed25af07fb4205f0207c2573b901aa8ef6c0fd22248834533",
+      "id": "2138805081932001443",
+      "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
+      "url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "postCreatedAt": "2027-01-01T01:10:43.000Z",
+      "detectedAt": "2027-01-02T08:35:02.999Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Enjoy a full usage reset to start the year in style",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Enjoy a full usage reset to start the year in style",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "0e87d97d8ffa2b6b55c09b19c83159b92687f4b3f4944d904ffd5e7ccf8ad563",
+      "id": "2138759663550452084",
+      "text": "5pm PST",
+      "url": "https://x.com/thsottiaux/status/2138759663550452084",
+      "postCreatedAt": "2026-12-31T22:10:14.000Z",
+      "detectedAt": "2027-01-02T08:35:02.999Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "5pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "5pm PST",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "e322a07ee9818aab8cd37c255073764c15fcf055fadd6dadf62fdb53a027a74a",
+      "id": "2138708920264990785",
+      "text": "Great questions. Let me go through them one by one\n\n> You mentioned the data reached your servers but went unused. Was that data retained anywhere, including logs or backups? And will previously collected data be permanently deleted?\n\nData was stored without processing. All data that unintentionally made it to our servers is in the process of being deleted and that deletion will be completed today.\n\n> Also, when did OpenAI first become aware of this issue?\n\nWe became aware of it a couple of hours ago some time after 7:30am, after which the investigation immediately started to understand the issue. We receive a too many GitHub issues to go through, but I am looking with the team for better ways to surface issues filed that are related to privacy & security.\n\n> Given that this dates back to June, will affected users be able to determine what information was collected from their machines?\n\nWe're deleting the data that made it to the servers by mistake and will not retain the data or any information about the data itself, which means that we won't be able to provide this information.",
+      "url": "https://x.com/thsottiaux/status/2138708920264990785",
+      "postCreatedAt": "2026-12-31T18:48:36.000Z",
+      "detectedAt": "2027-01-02T08:35:02.999Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Great questions. Let me go through them one by one\n\n> You mentioned the data reached your servers but went unused. Was that data retained anywhere, including logs or backups? And will previously collected data be permanently deleted?\n\nData was stored without processing. All data that unintentionally made it to our servers is in the process of being deleted and that deletion will be completed today.\n\n> Also, when did OpenAI first become aware of this issue?\n\nWe became aware of it a couple of hours ago some time after 7:30am, after which the investigation immediately started to understand the issue. We receive a too many GitHub issues to go through, but I am looking with the team for better ways to surface issues filed that are related to privacy & security.\n\n> Given that this dates back to June, will affected users be able to determine what information was collected from their machines?\n\nWe're deleting the data that made it to the servers by mistake and will not retain the data or any information about the data itself, which means that we won't be able to provide this information.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Great questions. Let me go through them one by one\n\n> You mentioned the data reached your servers but went unused. Was that data retained anywhere, including logs or backups? And will previously collected data be permanently deleted?\n\nData was stored without processing. All data that unintentionally made it to our servers is in the process of being deleted and that deletion will be completed today.\n\n> Also, when did OpenAI first become aware of this issue?\n\nWe became aware of it a couple of hours ago some time after 7:30am, after which the investigation immediately started to understand the issue. We receive a too many GitHub issues to go through, but I am looking with the team for better ways to surface issues filed that are related to privacy & security.\n\n> Given that this dates back to June, will affected users be able to determine what information was collected from their machines?\n\nWe're deleting the data that made it to the servers by mistake and will not retain the data or any information about the data itself, which means that we won't be able to provide this information.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "a35828eaf96f6b5b8bc5059b1e125fdcc98ddca0bdbda4cec32ee17d0d211c74",
+      "id": "2138705110570336332",
+      "text": "On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\n\nAs part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332",
+      "postCreatedAt": "2026-12-31T18:33:28.000Z",
+      "detectedAt": "2027-01-02T08:35:02.999Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\n\nAs part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\n\nAs part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "ca417bdafc3bb612ae6a1f32da681c8849f5e401947cb10db13d610316ff4e1d",
+      "id": "2138509638547222619",
+      "text": "@Cowsep Tomorrow = Reset",
+      "url": "https://x.com/thsottiaux/status/2138509638547222619",
+      "postCreatedAt": "2026-12-31T05:36:44.000Z",
+      "detectedAt": "2027-01-02T08:35:02.999Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@Cowsep Tomorrow = Reset",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@Cowsep Tomorrow = Reset",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "5db4f6937a357c9db17c97277dddad26d61abdf59bdb56cc47ffadebf74b9090",
+      "id": "2138488687654748540",
+      "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "postCreatedAt": "2026-12-31T04:13:28.000Z",
+      "detectedAt": "2027-01-02T08:35:02.999Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Humans here decide when to reset your rate limits",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Humans here decide when to reset your rate limits",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "I know some of you trust me less now when I say that was the last reset of the year",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "I know some of you trust me less now when I say that was the last reset of the year",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one",
+          "time": {
+            "kind": "date",
+            "start": "2027-12-30T08:13:28.000Z",
+            "end": "2027-12-31T08:13:28.000Z",
+            "evidence": "the year",
+            "note": "按配置假设原文时区为 America/Los_Angeles"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "5e63f90224ce604bbf7adc0dee25377f552d0be37e7e60f64408e50ec5be4c2a",
+      "id": "2138427656140116438",
+      "text": "@TimJayas Not today, not today",
+      "url": "https://x.com/thsottiaux/status/2138427656140116438",
+      "postCreatedAt": "2026-12-31T00:10:57.000Z",
+      "detectedAt": "2027-01-02T08:35:02.973Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@TimJayas Not today, not today",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@TimJayas Not today, not today",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "8cb1e0e1117e455c37eb4908635b8c894bd837b38d2dded47f6c04c3860ad842",
+      "id": "2138418160546218012",
+      "text": "A couple things!\n\n- Luna is by itself very cheap (80 times less on a per token basis).\n- You are showing the messages part of the dashboard, not the usage part. I doubt that this is translating into much usage, it should be ~ 0.1% of total weekly usage.\n- The increase is due to Luna being used for progress labels, which are update summaries shown while the main thread is going and we made some changes to it recently where it is more frequent for long tasks.\n\nAnd I think that should all in all answer your concerns.",
+      "url": "https://x.com/thsottiaux/status/2138418160546218012",
+      "postCreatedAt": "2026-12-30T23:33:14.000Z",
+      "detectedAt": "2027-01-02T08:35:02.972Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "A couple things!\n\n- Luna is by itself very cheap (80 times less on a per token basis).\n- You are showing the messages part of the dashboard, not the usage part. I doubt that this is translating into much usage, it should be ~ 0.1% of total weekly usage.\n- The increase is due to Luna being used for progress labels, which are update summaries shown while the main thread is going and we made some changes to it recently where it is more frequent for long tasks.\n\nAnd I think that should all in all answer your concerns.",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "A couple things!\n\n- Luna is by itself very cheap (80 times less on a per token basis).\n- You are showing the messages part of the dashboard, not the usage part. I doubt that this is translating into much usage, it should be ~ 0.1% of total weekly usage.\n- The increase is due to Luna being used for progress labels, which are update summaries shown while the main thread is going and we made some changes to it recently where it is more frequent for long tasks.\n\nAnd I think that should all in all answer your concerns.",
+            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "email"
+      ],
+      "origin": "live"
+    },
     {
       "version": "a6ca3e434b7f40fd166d9da359df4648fd087cd662f9799b4da78b6266901088",
       "id": "2138391633905508386",
@@ -293,290 +625,6 @@
             "start": null,
             "end": null,
             "evidence": "@AIDispatchLab Better be on top of your token game with a name like that",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
-      "id": "2136995950824673692",
-      "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
-      "url": "https://x.com/thsottiaux/status/2136995950824673692",
-      "postCreatedAt": "2026-12-27T01:21:52.000Z",
-      "detectedAt": "2026-12-27T02:54:30.538Z",
-      "events": [
-        {
-          "type": "reset",
-          "status": "completed",
-          "evidence": "Plus reset got a bit stuck, but done now",
-          "time": {
-            "kind": "exact",
-            "start": "2026-12-27T01:21:52.000Z",
-            "end": null,
-            "evidence": "now"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "880fe1c9f2a2a8bcc9590baf140d3c18f6e783d902fc15fd25779ba2f55c38e6",
-      "id": "2136951193494839677",
-      "text": "@javpixel_art You have 10 mins",
-      "url": "https://x.com/thsottiaux/status/2136951193494839677",
-      "postCreatedAt": "2026-12-26T22:24:01.000Z",
-      "detectedAt": "2026-12-26T23:49:33.492Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@javpixel_art You have 10 mins",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@javpixel_art You have 10 mins",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "efd994ccb6ed59ed7cd26c8a4f741bd82e068dbefbaf88701667eb3a43a6f439",
-      "id": "2136950577896870018",
-      "text": "Give it 15 mins, should be all set",
-      "url": "https://x.com/thsottiaux/status/2136950577896870018",
-      "postCreatedAt": "2026-12-26T22:21:35.000Z",
-      "detectedAt": "2026-12-26T23:49:33.492Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Give it 15 mins, should be all set",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Give it 15 mins, should be all set",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
-      "id": "2136595292728484104",
-      "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
-      "url": "https://x.com/thsottiaux/status/2136595292728484104",
-      "postCreatedAt": "2026-12-25T22:49:48.000Z",
-      "detectedAt": "2026-12-25T23:53:01.283Z",
-      "events": [
-        {
-          "type": "reset",
-          "status": "announced",
-          "evidence": "Second reset landing tomorrow by 4pm PST",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Second reset landing tomorrow by 4pm PST",
-            "note": "同一事件包含多个时间，需要核对原文"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
-      "id": "2136547424890200433",
-      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
-      "url": "https://x.com/thsottiaux/status/2136547424890200433",
-      "postCreatedAt": "2026-12-25T19:39:35.000Z",
-      "detectedAt": "2026-12-25T20:04:30.724Z",
-      "events": [
-        {
-          "type": "reset",
-          "status": "scheduled",
-          "evidence": "Reset lands before 1pm PST today",
-          "time": {
-            "kind": "exact",
-            "start": "2026-12-25T21:00:00.000Z",
-            "end": null,
-            "evidence": "1pm PST today"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "9e98de30849cac1d0404e12db9a052ef222c4be7bec7be7eeac10983e6424788",
-      "id": "2136546872844271733",
-      "text": "What would you like under your Christmas tree this year?",
-      "url": "https://x.com/thsottiaux/status/2136546872844271733",
-      "postCreatedAt": "2026-12-25T19:37:24.000Z",
-      "detectedAt": "2026-12-25T20:04:30.703Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "What would you like under your Christmas tree this year?",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "What would you like under your Christmas tree this year?",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
-      "id": "2135894450614550969",
-      "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
-      "url": "https://x.com/thsottiaux/status/2135894450614550969",
-      "postCreatedAt": "2026-12-24T00:24:54.000Z",
-      "detectedAt": "2026-12-24T07:53:15.111Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "or just for fun (generating one for my reset button right now)",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "or just for fun (generating one for my reset button right now)",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "e27f47f2a6307430d2f50e8ac12b9bc78257890191823486afba74fc8428f974",
-      "id": "2135870320909381660",
-      "text": "@hydralabsai Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.",
-      "url": "https://x.com/thsottiaux/status/2135870320909381660",
-      "postCreatedAt": "2026-12-23T22:49:01.000Z",
-      "detectedAt": "2026-12-24T07:53:15.108Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@hydralabsai Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@hydralabsai Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "2d40a358b59dbddd0b84c5c001a0598bb08ff767ef4c1b3494d30a37dc5c86db",
-      "id": "2135089206490013913",
-      "text": "Codex app was Feb 2 this year?! @ajambrosino",
-      "url": "https://x.com/thsottiaux/status/2135089206490013913",
-      "postCreatedAt": "2026-12-21T19:05:09.000Z",
-      "detectedAt": "2026-12-21T22:48:26.062Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Codex app was Feb 2 this year?! @ajambrosino",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Codex app was Feb 2 this year?! @ajambrosino",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "784e05548d1d4d753119ca327095f3453231e39deb7c8fd003b45812ec753c4b",
-      "id": "2134916389551132815",
-      "text": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..",
-      "url": "https://x.com/thsottiaux/status/2134916389551132815",
-      "postCreatedAt": "2026-12-21T07:38:26.000Z",
-      "detectedAt": "2026-12-21T15:55:45.160Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..",
-            "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
-          }
-        }
-      ],
-      "deliveryChannels": [
-        "email"
-      ],
-      "origin": "live"
-    },
-    {
-      "version": "49ced4523a0aeb4cab58e822c78596f308bc974e60275d607e6339d6ee80ab61",
-      "id": "2134413765903069224",
-      "text": "Back to 100%. What will you do this weekend?",
-      "url": "https://x.com/thsottiaux/status/2134413765903069224",
-      "postCreatedAt": "2026-12-19T22:21:11.000Z",
-      "detectedAt": "2026-12-19T23:27:56.318Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Back to 100%. What will you do this weekend?",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Back to 100%. What will you do this weekend?",
             "note": "含时间、额度或落地暗示，尚未确认是重置；原文转发，请自行查看原帖判断"
           }
         }
